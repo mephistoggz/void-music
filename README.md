@@ -2,10 +2,10 @@
   <img src="docs/icon.png" width="128" alt="Void icon">
 </p>
 
-<h1 align="center">Void</h1>
+<h1 align="center">void-music</h1>
 
 <p align="center">
-  A native macOS music player for YouTube Music and your local audio files.<br>
+  Void is an open-source macOS music player for YouTube Music and local audio files.<br>
   Built with SwiftUI and AppKit. No API key, no Electron, no dependencies.
 </p>
 
@@ -55,15 +55,15 @@
 
 ## Install
 
-1. Download `Void.dmg` from the [latest release](https://github.com/mephistoggz/void/releases/latest).
+1. Download `Void.dmg` from the [latest release](https://github.com/mephistoggz/void-music/releases/latest).
 2. Open it and drag Void into Applications.
 3. The app is signed ad hoc and not notarized. On first launch, right-click the app and choose Open, or allow it in System Settings → Privacy & Security.
 
 ## Build from source
 
 ```sh
-git clone https://github.com/mephistoggz/void.git
-cd void
+git clone https://github.com/mephistoggz/void-music.git
+cd void-music
 ./Scripts/release.sh
 open dist/Void.app
 ```

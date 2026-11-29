@@ -1,8 +1,8 @@
-# Void
+# void-music
 
 <p align="center"><img src="docs/icon.png" width="128" alt="Void simgesi"></p>
 
-macOS 14 ve üzeri için SwiftUI ve AppKit ile yazılmış müzik arşivi ve oynatıcı. Arayüz İngilizce ve Türkçedir (Settings → General → Language). YouTube Music bağlantıları ve Mac’teki ses dosyaları aynı yerel arşivde tutulur.
+Void, YouTube Music ve yerel ses dosyaları için açık kaynaklı bir macOS müzik oynatıcısıdır. macOS 14 ve üzerini destekler. Arayüz İngilizce ve Türkçedir (Settings → General → Language). YouTube Music bağlantıları ve Mac’teki ses dosyaları aynı yerel arşivde tutulur.
 
 [English](README.md)
 
@@ -19,7 +19,7 @@ macOS 14 ve üzeri için SwiftUI ve AppKit ile yazılmış müzik arşivi ve oyn
 
 ## Kurulum
 
-1. [Son sürümden](https://github.com/mephistoggz/void/releases/latest) `Void.dmg` dosyasını indirin.
+1. [Son sürümden](https://github.com/mephistoggz/void-music/releases/latest) `Void.dmg` dosyasını indirin.
 2. Dosyayı açın ve Void simgesini Applications klasörüne sürükleyin.
 3. Uygulamayı Applications içinden açın.
 
