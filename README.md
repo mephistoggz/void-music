@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/dependencies-none-brightgreen" alt="No dependencies">
 </p>
 
-<p align="center"><a href="README.tr.md">Türkçe</a></p>
+<p align="center"><a href="https://mephistoggz.github.io/void-music/">Website and download</a> · <a href="README.tr.md">Türkçe</a></p>
 
 ![Void home screen](docs/screenshots/home.png)
 

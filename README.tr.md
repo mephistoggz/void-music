@@ -4,7 +4,7 @@
 
 Void, YouTube Music ve yerel ses dosyaları için açık kaynaklı bir macOS müzik oynatıcısıdır. macOS 14 ve üzerini destekler. Arayüz İngilizce ve Türkçedir (Settings → General → Language). YouTube Music bağlantıları ve Mac’teki ses dosyaları aynı yerel arşivde tutulur.
 
-[English](README.md)
+[Tanıtım ve indirme sayfası](https://mephistoggz.github.io/void-music/tr/) · [English](README.md)
 
 ![Void ana ekranı](docs/screenshots/home.png)
 

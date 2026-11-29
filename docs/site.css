@@ -1,0 +1,51 @@
+:root {
+  color-scheme: dark;
+  --ink: #f4f3ef;
+  --muted: #b7b6b3;
+  --line: #363638;
+  background: #111113;
+  color: var(--ink);
+  font: 100%/1.55 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .22em; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 2px solid white; outline-offset: 5px; }
+.wrap { width: min(69rem, 90%); margin: auto; }
+header, nav, .links, footer { display: flex; gap: 1.35rem; align-items: center; }
+header, footer { justify-content: space-between; padding: 1rem 0; }
+header { border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--ink); font-weight: 650; font-size: 1.08rem; }
+.brand img { width: 2.25rem; height: 2.25rem; }
+header a { text-decoration: none; }
+nav, footer, .requirements { font-size: .9rem; color: var(--muted); }
+nav a:hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; padding: clamp(2rem,5vw,5rem) 0; gap: 1rem; }
+h1, h2, p { margin: 0; }
+h1, h2 { line-height: 1.03; font-weight: 550; letter-spacing: -.055em; }
+h1 { font-size: clamp(3.25rem,8vw,7.7rem); }
+h2 { font-size: clamp(2rem,5vw,3.6rem); }
+.lead { font-size: clamp(1.15rem,2vw,1.45rem); max-width: 33rem; color: #d4d3cf; margin: 1.3rem 0 1.6rem; }
+.links { flex-wrap: wrap; gap: 1.2rem; }
+.download { display: inline-block; padding: .78rem 1.35rem; border-radius: 2rem; background: #eeeae2; color: #1a1918; font-weight: 650; text-decoration: none; }
+.download:hover { background: white; color: black; }
+.requirements { margin-top: .8rem; }
+.art { width: min(100%,27rem); height: auto; justify-self: end; }
+figure { margin: 0; }
+.screen { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .85rem; }
+.showcase { border-top: 1px solid var(--line); padding: 2.8rem 0 1.6rem; }
+.showcase h2 { margin-bottom: 1.7rem; }
+.features { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; padding: 2rem 0 3rem; }
+h3 { font-size: 1.1rem; margin: 0 0 .35rem; }
+.features p, .install p { color: var(--muted); }
+.install { border-top: 1px solid var(--line); padding: 2.5rem 0; display: grid; grid-template-columns: 1fr 1.3fr; gap: 1.5rem; }
+.install p + p { margin-top: .85rem; }
+footer { border-top: 1px solid var(--line); flex-wrap: wrap; }
+@media (max-width: 45rem) {
+  nav { gap: .85rem; }
+  .hero { grid-template-columns: minmax(0,1fr); padding: 1.8rem 0 2.5rem; }
+  .art { grid-row: 1; width: 9rem; justify-self: start; margin-left: -.7rem; }
+  .features, .install { grid-template-columns: 1fr; gap: 1.3rem; }
+  .features { padding: 1.4rem 0 2rem; }
+}
