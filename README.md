@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/icon.png" width="128" alt="NOCTURNE icon">
+  <img src="docs/icon.png" width="128" alt="Void icon">
 </p>
 
-<h1 align="center">NOCTURNE</h1>
+<h1 align="center">Void</h1>
 
 <p align="center">
   A native macOS music player for YouTube Music and your local audio files.<br>
@@ -18,12 +18,16 @@
 
 <p align="center"><a href="README.tr.md">Türkçe</a></p>
 
-<p align="center">
-  <a href="docs/promo.mp4"><img src="docs/promo.gif" width="720" alt="NOCTURNE promo video"></a><br>
-  <sub>30-second tour. <a href="docs/promo.mp4">Watch it with sound</a>.</sub>
-</p>
+![Void home screen](docs/screenshots/home.png)
 
-![NOCTURNE home screen](docs/screenshots/home.png)
+<details>
+<summary>Watch the 30-second tour of the previous Nocturne release</summary>
+
+<p align="center">
+  <a href="docs/promo.mp4"><img src="docs/promo.gif" width="720" alt="Void promo video"></a><br>
+  <sub>30-second tour of the previous Nocturne version. <a href="docs/promo.mp4">Watch it with sound</a>.</sub>
+</p>
+</details>
 
 ## Features
 
@@ -51,20 +55,20 @@
 
 ## Install
 
-1. Download `NOCTURNE.dmg` from the [latest release](https://github.com/mephistoggz/nocturne/releases/latest).
-2. Open it and drag NOCTURNE into Applications.
+1. Download `Void.dmg` from the [latest release](https://github.com/mephistoggz/void/releases/latest).
+2. Open it and drag Void into Applications.
 3. The app is signed ad hoc and not notarized. On first launch, right-click the app and choose Open, or allow it in System Settings → Privacy & Security.
 
 ## Build from source
 
 ```sh
-git clone https://github.com/mephistoggz/nocturne.git
-cd nocturne
+git clone https://github.com/mephistoggz/void.git
+cd void
 ./Scripts/release.sh
-open dist/NOCTURNE.app
+open dist/Void.app
 ```
 
-`release.sh` builds a universal app, signs it ad hoc and writes `dist/NOCTURNE.app` and `dist/NOCTURNE.dmg`. The app is not notarized, so Gatekeeper may ask for confirmation on first launch.
+`release.sh` builds a universal app, signs it ad hoc and writes `dist/Void.app` and `dist/Void.dmg`. The app is not notarized, so Gatekeeper may ask for confirmation on first launch.
 
 For development:
 
@@ -101,7 +105,7 @@ There is no bundled server and no analytics. The library lives in `~/Library/App
 
 ## Limitations
 
-- YouTube tracks need an internet connection; NOCTURNE does not download or store YouTube audio.
+- YouTube tracks need an internet connection; Void does not download or store YouTube audio.
 - Ads, quality, region locks and embedding permissions are decided by YouTube. Some videos cannot be played in an embedded player.
 - The search and browse endpoints are not an official API and can change without notice.
 - Lyrics are not available for every song, and timing can drift when the video differs from the album recording.
@@ -127,7 +131,7 @@ Issues and pull requests are welcome. To add a language, copy `Resources/tr.lpro
 
 ## Disclaimer
 
-NOCTURNE is an independent project. It is not affiliated with, endorsed by or sponsored by Google, YouTube or Apple. YouTube and YouTube Music are trademarks of Google LLC. Use it in line with the terms of the services you connect to.
+Void is an independent project. It is not affiliated with, endorsed by or sponsored by Google, YouTube or Apple. YouTube and YouTube Music are trademarks of Google LLC. Use it in line with the terms of the services you connect to.
 
 ## License
 

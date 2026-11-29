@@ -69,7 +69,7 @@ struct OnlineCatalog: View {
     if let version = Bundle(path: "/Applications/Safari.app")?.object(
       forInfoDictionaryKey: "CFBundleShortVersionString") as? String
     {
-      config.applicationNameForUserAgent = "Version/" + version + " Safari/605.1.15 NOCTURNE/1.1"
+      config.applicationNameForUserAgent = "Version/" + version + " Safari/605.1.15 Void/1.1"
     }
     config.mediaTypesRequiringUserActionForPlayback = .all
     web = WKWebView(frame: .zero, configuration: config)
@@ -148,7 +148,7 @@ struct OnlineCatalog: View {
     if url.host == "accounts.google.com" {
       decisionHandler(.cancel)
       message = L(
-        "Account sync requires Google authorization. Use Playlists → Import Takeout to bring your playlists into NOCTURNE.")
+        "Account sync requires Google authorization. Use Playlists → Import Takeout to bring your playlists into Void.")
       return
     }
     guard url.scheme == "https", let host = url.host,

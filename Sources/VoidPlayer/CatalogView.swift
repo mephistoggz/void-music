@@ -291,7 +291,7 @@ struct CatalogView: View {
           } catch {}
         }
         .onAppear { field = true }.onReceive(
-          NotificationCenter.default.publisher(for: .init("NocturneFocusSearch"))
+          NotificationCenter.default.publisher(for: .init("VoidFocusSearch"))
         ) { _ in field = true }
       if !s.query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
         Button { searchMusic() } label: { Label("Search music", systemImage: "magnifyingglass") }

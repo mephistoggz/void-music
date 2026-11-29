@@ -42,7 +42,7 @@ enum Lyrics {
       .init(name: "q", value: query(track))
     ])
     var r = URLRequest(url: url, timeoutInterval: 12)
-    r.setValue("NOCTURNE (macOS music player)", forHTTPHeaderField: "User-Agent")
+    r.setValue("Void (macOS music player)", forHTTPHeaderField: "User-Agent")
     guard let (data, response) = try? await URLSession.shared.data(for: r),
       (response as? HTTPURLResponse)?.statusCode == 200,
       let rows = try? JSONDecoder().decode([Row].self, from: data)

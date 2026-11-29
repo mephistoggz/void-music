@@ -1,5 +1,5 @@
-/* Keys are the English strings used in Sources/Nocturne. Missing keys fall back to English. */
-"Account sync requires Google authorization. Use Playlists → Import Takeout to bring your playlists into NOCTURNE." = "Hesap eşitlemesi Google yetkilendirmesi gerektirir. Çalma listelerinizi NOCTURNE'a almak için Çalma Listeleri → Takeout içe aktar yolunu kullanın.";
+/* Keys are the English strings used in Sources/VoidPlayer. Missing keys fall back to English. */
+"Account sync requires Google authorization. Use Playlists → Import Takeout to bring your playlists into Void." = "Hesap eşitlemesi Google yetkilendirmesi gerektirir. Çalma listelerinizi Void’e almak için Çalma Listeleri → Takeout içe aktar yolunu kullanın.";
 "Account sync requires a Google Desktop OAuth client with YouTube Data API v3 enabled. Select its JSON file to connect." = "Hesap eşitlemesi, YouTube Data API v3 etkinleştirilmiş bir Google Masaüstü OAuth istemcisi gerektirir. Bağlanmak için JSON dosyasını seçin.";
 "Add YouTube Link…" = "YouTube Bağlantısı Ekle…";
 "Add YouTube link…" = "YouTube bağlantısı ekle…";
@@ -124,7 +124,7 @@
 "Rename playlist" = "Çalma listesini yeniden adlandır";
 "Rename…" = "Yeniden adlandır…";
 "Repeat" = "Tekrarla";
-"Restart NOCTURNE to apply the language." = "Dili uygulamak için NOCTURNE'u yeniden başlatın.";
+"Restart Void to apply the language." = "Dili uygulamak için Void’i yeniden başlatın.";
 "Restart now" = "Şimdi yeniden başlat";
 "Restore main window size and position" = "Ana pencerenin boyutunu ve konumunu hatırla";
 "Retry" = "Yeniden dene";
@@ -179,7 +179,7 @@
 "YouTube could not share this track. It may be private, unavailable, or restricted." = "YouTube bu parçayı paylaşamadı. Gizli, kullanılamıyor veya kısıtlı olabilir.";
 "YouTube is receiving too many requests. Try again later." = "YouTube çok fazla istek alıyor. Daha sonra yeniden deneyin.";
 "YouTube player ready" = "YouTube oynatıcı hazır";
-"YouTube playlists sync every 30 minutes while NOCTURNE is open." = "YouTube çalma listeleri NOCTURNE açıkken 30 dakikada bir eşitlenir.";
+"YouTube playlists sync every 30 minutes while Void is open." = "YouTube çalma listeleri Void açıkken 30 dakikada bir eşitlenir.";
 "YouTube results" = "YouTube sonuçları";
 "YouTube returned a repeated page. Sync was stopped." = "YouTube aynı sayfayı yeniden döndürdü. Eşitleme durduruldu.";
 "YouTube returned an empty title." = "YouTube boş bir başlık döndürdü.";
@@ -191,7 +191,7 @@
 "playlists" = "çalma listesi";
 "Sign in to YouTube Music" = "YouTube Music'te oturum aç";
 "Sign in to YouTube Music…" = "YouTube Music'te oturum aç…";
-"Sign in once and your YouTube Music playlists are copied into NOCTURNE and kept up to date. No API key is needed." = "Bir kez oturum açın; YouTube Music çalma listeleriniz NOCTURNE'a kopyalanır ve güncel tutulur. API anahtarı gerekmez.";
+"Sign in once and your YouTube Music playlists are copied into Void and kept up to date. No API key is needed." = "Bir kez oturum açın; YouTube Music çalma listeleriniz Void’e kopyalanır ve güncel tutulur. API anahtarı gerekmez.";
 "Your YouTube Music session expired. Sign in again." = "YouTube Music oturumunuzun süresi doldu. Yeniden oturum açın.";
 "No playlists were found in this YouTube Music account. Sign in again if the session expired." = "Bu YouTube Music hesabında çalma listesi bulunamadı. Oturumun süresi dolduysa yeniden oturum açın.";
 "No lyrics found for this track." = "Bu parça için şarkı sözü bulunamadı.";
@@ -232,4 +232,4 @@
 "YouTube Music has not confirmed the removal. Sync again to check." = "YouTube Music kaldırma işlemini henüz doğrulamadı. Kontrol etmek için yeniden eşitleyin.";
 "Sync is running. Try again when it finishes." = "Eşitleme sürüyor. Tamamlandığında tekrar deneyin.";
 "Theme" = "Tema";
-"Nocturne (Default)" = "Nocturne (Varsayılan)";
+"Void (Default)" = "Void (Varsayılan)";

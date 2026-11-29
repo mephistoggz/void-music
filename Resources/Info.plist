@@ -3,14 +3,14 @@
 <plist version="1.0"><dict>
 <key>CFBundleDevelopmentRegion</key><string>en</string>
 <key>CFBundleLocalizations</key><array><string>en</string><string>tr</string></array>
-<key>CFBundleName</key><string>NOCTURNE</string>
-<key>CFBundleDisplayName</key><string>NOCTURNE</string>
+<key>CFBundleName</key><string>Void</string>
+<key>CFBundleDisplayName</key><string>Void</string>
 <key>CFBundleIdentifier</key><string>studio.nocturne.player</string>
-<key>CFBundleExecutable</key><string>Nocturne</string>
+<key>CFBundleExecutable</key><string>Void</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleIconFile</key><string>Nocturne.icns</string>
-<key>CFBundleShortVersionString</key><string>1.5</string>
-<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleIconFile</key><string>Void.icns</string>
+<key>CFBundleShortVersionString</key><string>1.6</string>
+<key>CFBundleVersion</key><string>7</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>LSApplicationCategoryType</key><string>public.app-category.music</string>
 <key>NSHighResolutionCapable</key><true/>

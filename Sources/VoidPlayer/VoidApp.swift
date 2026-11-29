@@ -1,11 +1,12 @@
 import SwiftUI
 
-@main struct NocturneApp: App {
+@main struct VoidApp: App {
   @NSApplicationDelegateAdaptor(Delegate.self) var delegate
   @StateObject var s = Session.shared
+  @AppStorage("showVideo") private var showVideo = false
   @Environment(\.openWindow) var openWindow
   var body: some Scene {
-    Window("NOCTURNE", id: "main") { MainWindow(s: s).background(FrameHook(mini: false)).modifier(ThemeScope()) }
+    Window("Void", id: "main") { MainWindow(s: s).background(FrameHook(mini: false)).modifier(ThemeScope()) }
       .defaultSize(width: 1050, height: 690)
       .commands {
         CommandGroup(replacing: .newItem) {
@@ -25,6 +26,9 @@ import SwiftUI
           Button("Next Track") { s.next() }.keyboardShortcut(.rightArrow, modifiers: .command)
           Button("Previous Track") { s.previous() }.keyboardShortcut(
             .leftArrow, modifiers: .command)
+          Button(L(showVideo ? "Hide video" : "Show video")) { showVideo.toggle() }
+            .disabled(s.inlinePlayer == nil)
+          Button("Stop playback") { s.stopEngine() }.disabled(s.inlinePlayer == nil)
           Divider()
           Button("Mini Player") { openWindow(id: "mini") }.keyboardShortcut(
             "m", modifiers: [.command, .shift])
@@ -32,7 +36,7 @@ import SwiftUI
             openWindow(id: "main")
             s.expanded = false
             s.route = .search
-            NotificationCenter.default.post(name: .init("NocturneFocusSearch"), object: nil)
+            NotificationCenter.default.post(name: .init("VoidFocusSearch"), object: nil)
           }.keyboardShortcut("f")
         }
       }
@@ -69,7 +73,7 @@ struct Mini: View {
         Cover(track: s.current, size: 42)
         VStack(alignment: .leading) {
           Text(s.current?.title ?? L("Nothing playing")).font(.headline)
-          Text(s.current?.artist ?? "NOCTURNE").font(.caption).foregroundStyle(.secondary)
+          Text(s.current?.artist ?? "Void").font(.caption).foregroundStyle(.secondary)
         }.lineLimit(1)
         Spacer()
         Transport(s: s, extra: false)
@@ -85,7 +89,7 @@ struct Mini: View {
     monitor = NSEvent.addLocalMonitorForEvents(matching: .keyDown) { event in
       guard event.keyCode == 49,
         event.modifierFlags.intersection(.deviceIndependentFlagsMask).isEmpty,
-        NSApp.keyWindow?.title == "NOCTURNE", !(NSApp.keyWindow?.firstResponder is NSTextView),
+        NSApp.keyWindow?.title == "Void", !(NSApp.keyWindow?.firstResponder is NSTextView),
         NSApp.keyWindow?.attachedSheet == nil
       else { return event }
       Session.shared.toggle()

@@ -12,15 +12,9 @@ struct MainWindow: View {
         if (sidebar && !s.expanded) || (s.inlinePlayer != nil && showVideo) {
           VStack(spacing: 0) {
             if sidebar && !s.expanded { sidebarView } else { Spacer() }
-            if let engine = s.inlinePlayer {
+            if showVideo, let engine = s.inlinePlayer {
               Divider()
-              if showVideo {
-                InlinePlayerView(engine: engine).id(ObjectIdentifier(engine)).frame(width: 216, height: 202)
-              }
-              HStack(spacing: 12) {
-                Button(L(showVideo ? "Hide video" : "Show video")) { showVideo.toggle() }
-                Button("Stop playback") { s.stopEngine() }
-              }.buttonStyle(.plain).padding(5)
+              InlinePlayerView(engine: engine).id(ObjectIdentifier(engine)).frame(width: 216, height: 202)
             }
           }.frame(width: (s.inlinePlayer != nil && showVideo) ? 216 : 194)
           Divider()
@@ -72,7 +66,7 @@ struct MainWindow: View {
     .sheet(item: $s.cropRequest) { CropCoverSheet(s: s, request: $0) }
     .sheet(isPresented: $s.naming) { NameList(s: s, id: s.editingList) }
     .alert(
-      "NOCTURNE", isPresented: Binding(get: { s.error != nil }, set: { if !$0 { s.error = nil } })
+      "Void", isPresented: Binding(get: { s.error != nil }, set: { if !$0 { s.error = nil } })
     ) {
       Button("OK") { s.error = nil }
     } message: {
@@ -113,7 +107,7 @@ struct MainWindow: View {
       VStack(alignment: .leading, spacing: 3) {
         HStack(spacing: 9) {
           Image(systemName: theme.symbol).font(.title2).foregroundStyle(theme == .classic ? Color.primary : theme.palette.accent)
-          Text("NOCTURNE").font(theme.heading(14)).tracking(2)
+          Text("Void").font(theme.heading(14)).tracking(2)
         }.padding(.bottom, 19)
         group("Discover")
         nav("Home", "house", .home)

@@ -4,7 +4,7 @@ import SwiftUI
 import Testing
 import WebKit
 
-@testable import Nocturne
+@testable import VoidPlayer
 
 @Test func youtubeSearchParsing() throws {
   let json = try JSONSerialization.jsonObject(with: Data(#"""

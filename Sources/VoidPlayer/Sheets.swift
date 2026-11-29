@@ -163,7 +163,7 @@ struct Preferences: View {
           }
         }
         if language != launchLanguage {
-          LabeledContent("Restart NOCTURNE to apply the language.") {
+          LabeledContent("Restart Void to apply the language.") {
             Button("Restart now") {
               let config = NSWorkspace.OpenConfiguration()
               config.createsNewApplicationInstance = true

@@ -45,7 +45,7 @@ enum OpenMusicIndex {
     let u = URL(string: "https://www.wikidata.org/w/api.php")!.appending(
       queryItems: params.map { .init(name: $0.key, value: $0.value) })
     var r = URLRequest(url: u, timeoutInterval: 14)
-    r.setValue("NOCTURNE/1.1 (macOS music catalog)", forHTTPHeaderField: "User-Agent")
+    r.setValue("Void/1.1 (macOS music catalog)", forHTTPHeaderField: "User-Agent")
     let (data, response) = try await URLSession.shared.data(for: r)
     guard (response as? HTTPURLResponse)?.statusCode == 200 else {
       throw Issue("The open music index is unavailable. Try again shortly.")

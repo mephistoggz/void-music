@@ -81,10 +81,10 @@ struct Pressing: View {
           startPoint: .init(x: label.minX, y: label.minY),
           endPoint: .init(x: label.maxX, y: label.maxY)))
       ctx.draw(
-        Text("N").font(.system(size: n * 0.062, weight: .black, design: .serif)).italic()
+        Text("V").font(.system(size: n * 0.062, weight: .black, design: .serif)).italic()
           .foregroundColor(.black.opacity(0.7)), at: .init(x: c.x, y: c.y - n * 0.07))
       ctx.draw(
-        Text("N O C T U R N E").font(.system(size: n * 0.017, weight: .bold)).foregroundColor(
+        Text("V O I D").font(.system(size: n * 0.017, weight: .bold)).foregroundColor(
           .black.opacity(0.78)), at: .init(x: c.x, y: c.y + n * 0.065))
       ctx.fill(Path(ellipseIn: r.insetBy(dx: n * 0.49, dy: n * 0.49)), with: .color(.black))
     }.accessibilityHidden(true)

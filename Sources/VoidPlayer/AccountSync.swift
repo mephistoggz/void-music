@@ -287,7 +287,7 @@ struct AccountControls: View {
   var body: some View {
     VStack(alignment: .leading, spacing: 8) {
       if sync.connected {
-        Text("YouTube playlists sync every 30 minutes while NOCTURNE is open.").font(.caption)
+        Text("YouTube playlists sync every 30 minutes while Void is open.").font(.caption)
         if let last {
           Text(L("Last synced") + " " + last.formatted()).font(.caption).foregroundStyle(.secondary)
         }
@@ -297,7 +297,7 @@ struct AccountControls: View {
         }
       } else {
         Text(
-          "Sign in once and your YouTube Music playlists are copied into NOCTURNE and kept up to date. No API key is needed."
+          "Sign in once and your YouTube Music playlists are copied into Void and kept up to date. No API key is needed."
         ).font(.caption).foregroundStyle(.secondary)
         Button("Sign in to YouTube Music…") { sync.signInToMusic() }.disabled(sync.busy)
         if AccountSync.bundled != nil {

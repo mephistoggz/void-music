@@ -23,7 +23,7 @@ enum PlayerTheme: String, CaseIterable, Identifiable {
   static let preference = "playerTheme"
   var name: String {
     switch self {
-    case .classic: return L("Nocturne (Default)")
+    case .classic: return L("Void (Default)")
     case .miku: return "Hatsune Miku"
     case .aero: return "Frutiger Aero"
     case .tokyo: return "Tokyo Afterglow"

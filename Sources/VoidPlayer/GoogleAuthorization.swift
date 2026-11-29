@@ -186,7 +186,7 @@ enum GoogleOAuth {
         let code = u.queryItems?.first(where: { $0.name == "code" })?.value
         let message =
           code == nil
-          ? "Sign-in cancelled. Return to NOCTURNE." : "Return to NOCTURNE to finish connecting."
+          ? "Sign-in cancelled. Return to Void." : "Return to Void to finish connecting."
         let reply =
           "HTTP/1.1 200 OK\r\nContent-Type: text/plain; charset=utf-8\r\nCache-Control: no-store\r\nConnection: close\r\nContent-Length: "
           + String(message.utf8.count) + "\r\n\r\n" + message
