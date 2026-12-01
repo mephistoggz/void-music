@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/dependencies-none-brightgreen" alt="No dependencies">
 </p>
 
-<p align="center"><a href="https://mephistoggz.github.io/void-music/">Website and download</a> · <a href="README.tr.md">Türkçe</a></p>
+<p align="center"><a href="https://mephistoggz.github.io/void-music/">Website and download</a> · <a href="#android">Android app</a> · <a href="README.tr.md">Türkçe</a></p>
 
 ![Void home screen](docs/screenshots/home.png)
 
@@ -47,6 +47,37 @@
 | Explore | Charts |
 | --- | --- |
 | ![Explore page](docs/screenshots/explore.png) | ![Charts page](docs/screenshots/charts.png) |
+
+## Android
+
+Void also has a native Android app. Its source is in [`android/`](android). It is written in Kotlin with Jetpack Compose and designed for a phone instead of being a copy of the Mac window. The interface is in English and Turkish.
+
+<p align="center">
+  <img src="docs/screenshots/android/home.png" width="19%" alt="Void for Android: home screen with the adaptive theme">
+  <img src="docs/screenshots/android/player.png" width="19%" alt="Void for Android: now playing">
+  <img src="docs/screenshots/android/playlist.png" width="19%" alt="Void for Android: a playlist">
+  <img src="docs/screenshots/android/library.png" width="19%" alt="Void for Android: library">
+  <img src="docs/screenshots/android/themes.png" width="19%" alt="Void for Android: choosing a theme on first launch">
+</p>
+
+- **Search, Explore and Charts** without an API key: songs, playlists, artists and albums.
+- **Background playback.** Music keeps playing with the screen off, with notification, lock-screen and headset controls.
+- **Downloads.** Save songs and whole playlists for offline listening.
+- **YouTube Music account.** Sign in once and your playlists and liked songs sync both ways. A playlist made in the app is made on YouTube Music too, and deleting one removes it there after a warning.
+- **Two themes.** Normal is black and white like the icon. Adaptive slowly takes its colours from the cover of the song that is playing.
+- **Playlists.** Give a playlist a cover of your own and drag playlists and the songs inside them into any order.
+- **Library.** Favourites, history, recently played lists and songs on Home, audio files from the phone, and synced lyrics from LRCLIB.
+
+The Android app works differently from the Mac app. It plays the audio stream directly (through [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor)) instead of the embedded YouTube player, and it can download. That is against YouTube's terms of service, so the app cannot be on Google Play, it is installed as an APK, and it can stop working when YouTube changes something.
+
+It needs Android 8.0 or later. To build the APK you need JDK 21 and the Android SDK:
+
+```sh
+cd android
+./gradlew :app:assembleRelease
+```
+
+See [`android/README.md`](android/README.md) for signing, tests and the layout of the code.
 
 ## Requirements
 
@@ -136,6 +167,8 @@ Void is an independent project. It is not affiliated with, endorsed by or sponso
 ## License
 
 [MIT](LICENSE) © 2026 Mephistoggz
+
+The Android app in `android/` is licensed separately under [GPL-3.0](android/LICENSE), because it links NewPipeExtractor. The parts it takes from the Mac app stay under MIT (see [`android/NOTICE`](android/NOTICE)).
 
 Promo video music: “Megasong” by SdiviHall, public domain (CC0), from [OpenGameArt](https://opengameart.org/content/megasong).
 
