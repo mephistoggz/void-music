@@ -49,3 +49,18 @@ footer { border-top: 1px solid var(--line); flex-wrap: wrap; }
   .features, .install { grid-template-columns: 1fr; gap: 1.3rem; }
   .features { padding: 1.4rem 0 2rem; }
 }
+.download.secondary { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px #8b8b90; }
+.download.secondary:hover { background: #252528; }
+.android .intro { color: var(--muted); max-width: 45rem; margin: -.6rem 0 1.5rem; }
+.phone-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.75rem, 3vw, 2rem); }
+.phone-gallery a { display: block; }
+.phone-gallery img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .85rem; }
+.phone-gallery figcaption { color: var(--muted); font-size: .95rem; padding: .55rem 0; }
+.android details { margin: 1rem 0; }
+.android summary { cursor: pointer; width: fit-content; padding: .5rem 0; }
+.android details[open] summary { margin-bottom: .75rem; }
+.install p + h3 { margin-top: 1.5rem; }
+@media (max-width: 38rem) {
+  .phone-gallery { display: flex; overflow-x: auto; scroll-snap-type: x proximity; padding: .25rem; }
+  .phone-gallery figure { flex: 0 0 min(70%, 16rem); scroll-snap-align: start; }
+}

@@ -4,8 +4,8 @@
   <meta name="google-site-verification" content="MMq3BCCraytHi304OvuayBj6L3-Qx_lQLkWI0MmP1lE">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Void Music – YouTube Music Player for Mac</title>
-  <meta name="description" content="Play YouTube Music and local audio files in one open-source macOS player. Download Void for Intel and Apple Silicon Macs with macOS 14 or later.">
+  <title>Void Music – YouTube Music Player for Mac and Android</title>
+  <meta name="description" content="Listen to YouTube Music and local audio with Void. Download the open-source player for Mac or get the Android APK for offline listening and Android Auto.">
   <link rel="canonical" href="https://mephistoggz.github.io/void-music/">
   <link rel="alternate" hreflang="en" href="https://mephistoggz.github.io/void-music/">
   <link rel="alternate" hreflang="tr" href="https://mephistoggz.github.io/void-music/tr/">
@@ -14,8 +14,8 @@
   <link rel="stylesheet" href="./site.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Void Music">
-  <meta property="og:title" content="Void Music – YouTube Music Player for Mac">
-  <meta property="og:description" content="Play YouTube Music and local audio files in one open-source macOS player. Download Void for Intel and Apple Silicon Macs with macOS 14 or later.">
+  <meta property="og:title" content="Void Music – YouTube Music Player for Mac and Android">
+  <meta property="og:description" content="Listen to YouTube Music and local audio with Void. Download the open-source player for Mac or get the Android APK for offline listening and Android Auto.">
   <meta property="og:url" content="https://mephistoggz.github.io/void-music/">
   <meta property="og:image" content="https://mephistoggz.github.io/void-music/screenshots/home.png">
   <meta property="og:locale" content="en_US">
@@ -28,23 +28,45 @@
 <main>
   <section class="hero">
     <div><h1>Void Music</h1>
-      <p class="lead">YouTube Music and your local audio files, together in one open-source player for Mac.</p>
-      <div class="links"><a class="download" href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg">Download for Mac</a><a href="#install">Installation</a></div>
-      <p class="requirements">macOS 14+ · Intel &amp; Apple Silicon</p>
+      <p class="lead">YouTube Music and your local audio files in one open-source player for Mac and Android.</p>
+      <div class="links"><a class="download" href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg">Download for Mac</a><a class="download secondary" href="https://github.com/mephistoggz/void-music/releases/download/v1.6/Void.apk">Download for Android</a><a href="#install">Installation</a></div>
+      <p class="requirements">macOS 14+ (Intel &amp; Apple Silicon) · Android 8.0+</p>
     </div>
     <img class="art" src="./icon.png" width="1024" height="1024" alt="">
   </section>
-  <section class="showcase"><h2>Inside the player</h2>
+  <section id="android" class="showcase android">
+    <h2>Void on Android</h2>
+    <p class="intro">Download playlists for offline listening, tune the sound with a five-band equalizer and control playback on the road with Android Auto.</p>
+    <div class="phone-gallery">
+        <figure><a href="./screenshots/android/home.png"><img src="./screenshots/android/home.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Home"></a><figcaption>Home</figcaption></figure>
+        <figure><a href="./screenshots/android/player.png"><img src="./screenshots/android/player.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Now playing"></a><figcaption>Now playing</figcaption></figure>
+        <figure><a href="./screenshots/android/library.png"><img src="./screenshots/android/library.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Library"></a><figcaption>Library</figcaption></figure>
+    </div>
+    <details><summary>More Android screenshots (6)</summary>
+      <div class="phone-gallery">
+        <figure><a href="./screenshots/android/playlist.png"><img src="./screenshots/android/playlist.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Playlist"></a><figcaption>Playlist</figcaption></figure>
+        <figure><a href="./screenshots/android/themes.png"><img src="./screenshots/android/themes.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Themes"></a><figcaption>Themes</figcaption></figure>
+        <figure><a href="./screenshots/android/equalizer.png"><img src="./screenshots/android/equalizer.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Equalizer"></a><figcaption>Equalizer</figcaption></figure>
+        <figure><a href="./screenshots/android/sound.png"><img src="./screenshots/android/sound.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Sound settings"></a><figcaption>Sound settings</figcaption></figure>
+        <figure><a href="./screenshots/android/sleep.png"><img src="./screenshots/android/sleep.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Sleep timer"></a><figcaption>Sleep timer</figcaption></figure>
+        <figure><a href="./screenshots/android/crop.png"><img src="./screenshots/android/crop.png" width="822" height="1782" loading="lazy" decoding="async" alt="Void for Android – Playlist cover editor"></a><figcaption>Playlist cover editor</figcaption></figure>
+      </div>
+    </details>
+  </section>
+  <section class="showcase"><h2>Void on Mac</h2>
     <img class="screen" src="./screenshots/home.png" width="2100" height="1356" alt="Void’s Mac app showing the library sidebar, home screen and playback bar">
     <div class="features"><div><h3>A library for both</h3><p>Import audio files from your Mac and add a YouTube playlist by pasting its link.</p></div>
 <div><h3>Lyrics in time</h3><p>Open Now Playing to follow the lyrics. When synced lyrics are available, click a line to jump to that moment.</p></div>
 <div><h3>A smaller player</h3><p>Press ⇧⌘M to open the mini player. Play, pause and skip while the rest of your screen stays free.</p></div></div>
   </section>
-  <section id="install" class="install"><h2>Install on macOS</h2><div>
+  <section id="install" class="install"><h2>Installation</h2><div>
+    <h3>Android</h3>
+    <p>On a phone running Android 8.0 or later, download and open <a href="https://github.com/mephistoggz/void-music/releases/download/v1.6/Void.apk">Void 1.2.0 APK</a>. If prompted, allow your browser or file manager to install this app, then tap Install.</p>
+    <h3>macOS</h3>
     <p>Open the downloaded Void.dmg, drag Void into Applications and launch it from there.</p>
     <p>The app uses an ad hoc signature. macOS may ask you to approve the first launch in System Settings under Privacy &amp; Security.</p>
     <p><a href="https://github.com/mephistoggz/void-music/releases/latest">Latest release notes</a></p>
   </div></section>
 </main>
-<footer><span>An independent open-source project.</span><a href="https://github.com/mephistoggz/void-music/blob/main/LICENSE">MIT license</a></footer>
+<footer><span>An independent open-source project.</span><div class="links"><a href="https://github.com/mephistoggz/void-music/blob/main/LICENSE">macOS · MIT</a><a href="https://github.com/mephistoggz/void-music/blob/main/android/LICENSE">Android · GPL-3.0</a></div></footer>
 </div></body></html>
