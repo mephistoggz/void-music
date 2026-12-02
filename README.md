@@ -18,16 +18,12 @@
 
 <p align="center"><a href="https://mephistoggz.github.io/void-music/">Website and download</a> · <a href="#android">Android app</a> · <a href="README.tr.md">Türkçe</a></p>
 
-![Void home screen](docs/screenshots/home.png)
-
-<details>
-<summary>Watch the 30-second tour of the previous Nocturne release</summary>
-
 <p align="center">
-  <a href="docs/promo.mp4"><img src="docs/promo.gif" width="720" alt="Void promo video"></a><br>
-  <sub>30-second tour of the previous Nocturne version. <a href="docs/promo.mp4">Watch it with sound</a>.</sub>
+  <a href="https://mephistoggz.github.io/void-music/promo.mp4"><img src="docs/promo.gif" width="720" alt="Void promo video"></a><br>
+  <sub>30-second tour of the previous Nocturne version. <a href="https://mephistoggz.github.io/void-music/promo.mp4">Watch it with sound</a>.</sub>
 </p>
-</details>
+
+![Void home screen](docs/screenshots/home.png)
 
 ## Features
 

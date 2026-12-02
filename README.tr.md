@@ -6,16 +6,12 @@ Void, YouTube Music ve yerel ses dosyaları için açık kaynaklı bir macOS mü
 
 [Tanıtım ve indirme sayfası](https://mephistoggz.github.io/void-music/tr/) · [Android uygulaması](#android-uygulaması) · [English](README.md)
 
-![Void ana ekranı](docs/screenshots/home.png)
-
-<details>
-<summary>Önceki Nocturne sürümünün 30 saniyelik tanıtımını izleyin</summary>
-
 <p align="center">
-  <a href="docs/promo.mp4"><img src="docs/promo.gif" width="720" alt="Void tanıtım videosu"></a><br>
-  <sub>Önceki Nocturne sürümünden 30 saniyelik tanıtım. <a href="docs/promo.mp4">Sesli izleyin</a>.</sub>
+  <a href="https://mephistoggz.github.io/void-music/promo.mp4"><img src="docs/promo.gif" width="720" alt="Void tanıtım videosu"></a><br>
+  <sub>Önceki Nocturne sürümünden 30 saniyelik tanıtım. <a href="https://mephistoggz.github.io/void-music/promo.mp4">Sesli izleyin</a>.</sub>
 </p>
-</details>
+
+![Void ana ekranı](docs/screenshots/home.png)
 
 ## Kurulum
 
