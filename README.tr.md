@@ -1,12 +1,10 @@
-<p align="center"><img src="docs/icon.png" width="96" alt="Void"></p>
+<p align="right"><a href="README.md">English</a></p>
 
-<h1 align="center">Void Music</h1>
+<h1><img src="docs/readme/cover.jpg" width="100%" alt="Void Music — macOS"></h1>
 
-<p align="center">YouTube Music ve Mac’indeki ses dosyaları tek arşivde. Çalışırken Mini Player’ı aç, sözlere dönmek istediğinde albüm kapağına tıkla.</p>
+YouTube Music ve yerel ses dosyalarını Mac’inde tek arşivden dinle. Çalışırken Mini Player’ı kullan, şarkı sözlerini görmek için albüm kapağına tıkla.
 
-<p align="center"><strong><a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg">macOS için indir (DMG)</a></strong> &nbsp;·&nbsp; macOS 14+ · Intel &amp; Apple Silicon</p>
-
-<p align="center"><a href="https://github.com/mephistoggz/void-music/releases">Sürüm notları</a> · <a href="https://github.com/mephistoggz/void-mobile">Android uygulaması</a> · <a href="https://mephistoggz.github.io/void-music/tr/">Web sitesi</a> · <a href="README.md">English</a></p>
+**[Mac için Void’i indir](https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg)**
 
 <p align="center">
   <a href="https://mephistoggz.github.io/void-music/promo.mp4"><img src="docs/promo.gif" width="720" alt="Mac uygulamasının hareketli önizlemesi"></a><br>
@@ -15,9 +13,11 @@
 
 ## İlk kullanım
 
-1. [Void.dmg](https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg) dosyasını indirip aç. Void’i Uygulamalar klasörüne sürükle.
+1. macOS 14 veya üzeri yüklü Intel ya da Apple Silicon Mac’inde DMG’yi aç. Void’i Uygulamalar klasörüne sürükle.
 2. Void’i aç. Uygulama ad hoc imzalıdır. macOS onay isterse **Sistem Ayarları → Gizlilik ve Güvenlik** bölümünü aç.
 3. Müzik aramak için **⌘F**, YouTube bağlantısı eklemek için **⌘L**, Mac’indeki ses dosyalarını içe aktarmak için **⌘O** kullan.
+
+[Son sürümde neler değişti?](https://github.com/mephistoggz/void-music/releases/latest)
 
 ## Arşivin
 
@@ -35,9 +35,9 @@
 
 ![macOS üzerinde Void arşivi](docs/screenshots/home.png)
 
-| Keşfet | Bölgesel sıralamalar |
-| --- | --- |
-| ![Keşfet](docs/screenshots/explore.png) | ![Bölgesel sıralamalar](docs/screenshots/charts.png) |
+![Keşfet ve bölgesel sıralamaların yakından görünümü](docs/readme/discover.jpg)
+
+Tam boy görmek için [Keşfet](docs/screenshots/explore.png) veya [bölgesel sıralamalar](docs/screenshots/charts.png) ekranını aç.
 
 ## Hesap ve oynatma
 
@@ -80,3 +80,8 @@ Paketleme betiği Intel ve Apple Silicon için tek uygulama üretir ve `dist/Voi
 ## Lisans ve katkılar
 
 [MIT](LICENSE) · Mephistoggz tarafından geliştirilen bağımsız proje. Tanıtım videosunda SdiviHall’un “Megasong” adlı eseri kullanıldı (CC0). [OpenGameArt](https://opengameart.org/content/megasong)
+
+## Diğer bağlantılar
+
+- [Android için Void Mobile](https://github.com/mephistoggz/void-mobile/blob/main/README.tr.md)
+- [Void proje sitesi](https://mephistoggz.github.io/void-music/tr/)

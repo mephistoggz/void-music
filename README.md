@@ -1,12 +1,10 @@
-<p align="center"><img src="docs/icon.png" width="96" alt="Void"></p>
+<p align="right"><a href="README.tr.md">Türkçe</a></p>
 
-<h1 align="center">Void Music</h1>
+<h1><img src="docs/readme/cover.jpg" width="100%" alt="Void Music — macOS"></h1>
 
-<p align="center">YouTube Music and the audio files on your Mac, in one library. Open Mini Player and follow the lyrics as each line plays.</p>
+Play YouTube Music and local audio in one Mac library. Keep Mini Player beside your work, or open the album cover to follow the lyrics.
 
-<p align="center"><strong><a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg">Download for macOS (DMG)</a></strong> &nbsp;·&nbsp; macOS 14+ · Intel &amp; Apple Silicon</p>
-
-<p align="center"><a href="https://github.com/mephistoggz/void-music/releases">Release notes</a> · <a href="https://github.com/mephistoggz/void-mobile">Android app</a> · <a href="https://mephistoggz.github.io/void-music/">Website</a> · <a href="README.tr.md">Türkçe</a></p>
+**[Download Void for Mac](https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg)**
 
 <p align="center">
   <a href="https://mephistoggz.github.io/void-music/promo.mp4"><img src="docs/promo.gif" width="720" alt="Animated preview of the Mac app"></a><br>
@@ -15,9 +13,11 @@
 
 ## Getting started
 
-1. Download [Void.dmg](https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg), open it and drag Void into Applications.
+1. On a Mac running macOS 14 or later (Intel or Apple Silicon), open the DMG and drag Void into Applications.
 2. Launch Void. The app is signed ad hoc. If macOS asks for approval, open **System Settings → Privacy & Security**.
 3. Press **⌘F** to find music, **⌘L** to paste a YouTube link or **⌘O** to import audio from your Mac.
+
+[What changed in the latest release?](https://github.com/mephistoggz/void-music/releases/latest)
 
 ## Your library
 
@@ -35,9 +35,9 @@
 
 ![Void library on macOS](docs/screenshots/home.png)
 
-| Explore | Charts |
-| --- | --- |
-| ![Explore](docs/screenshots/explore.png) | ![Charts](docs/screenshots/charts.png) |
+![Close-up of Explore and regional Charts](docs/readme/discover.jpg)
+
+[Open Explore](docs/screenshots/explore.png) and [Charts](docs/screenshots/charts.png) at full size.
 
 ## Account and playback
 
@@ -80,3 +80,8 @@ The release script packages a universal app and writes `dist/Void.dmg`. Use the 
 ## Licence and credits
 
 [MIT](LICENSE) · Independent project by Mephistoggz. The promo features “Megasong” by SdiviHall (CC0). [OpenGameArt](https://opengameart.org/content/megasong)
+
+## More from Void
+
+- [Void Mobile for Android](https://github.com/mephistoggz/void-mobile#readme)
+- [Void project website](https://mephistoggz.github.io/void-music/)
