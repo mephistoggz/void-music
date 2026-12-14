@@ -1,0 +1,611 @@
+.app .sleeve {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(var(--angle), color-mix(in srgb, var(--accent) 20%, #101218), #101215);
+  color: var(--accent);
+  overflow: hidden;
+}
+.sleeve svg {
+  width: 55%;
+  height: 55%;
+  transform: rotate(var(--angle));
+  stroke-width: 1.4;
+}
+.spotImage .sleeve svg {
+  display: none;
+}
+.spotImage .sleeve {
+  background: radial-gradient(
+    circle at 72% 52%,
+    #060709 0 16%,
+    var(--accent) 16.3%,
+    #182423 19%,
+    #090a0c 38%
+  );
+}
+.record .sleeve svg {
+  transform: none;
+}
+.record img {
+  object-fit: cover;
+}
+.musicArt {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: inherit;
+  isolation: isolate;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--accent) 8%, var(--panel));
+}
+.musicArt img,
+.musicArt > i {
+  inset: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.musicArt > i {
+  font-weight: 750;
+  font-style: normal;
+  display: grid;
+  place-items: center;
+  letter-spacing: -0.05em;
+  color: var(--accent);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 23%, var(--panel)), var(--panel));
+  font-size: 2em;
+}
+.coverGrid .jacket {
+  background: var(--panel);
+}
+.jacket > .musicArt {
+  position: absolute;
+  inset: 0;
+}
+.jacket > .musicArt > i {
+  border-radius: 0;
+  transform: none;
+  opacity: 1;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 23%, var(--panel)), var(--panel));
+  color: var(--accent);
+  font-size: 38px;
+}
+.vault,
+.explorePage {
+  container-type: inline-size;
+  padding-bottom: 40px;
+}
+.vaultHead,
+.browseHead,
+.shelfControls,
+.moodRail,
+.quickLink,
+.libraryRows button,
+.hitLists button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.vaultHead h1,
+.browseHead h2 {
+  margin: 0 auto 0 0;
+}
+.vaultHead .primary,
+.vaultHead .chip {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13px;
+}
+.quickAccess {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px 14px;
+  margin: 22px 0 19px;
+}
+.quickAccess button {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  justify-content: start;
+  text-align: left;
+}
+.quickAccess .resumeTile {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  grid-row: span 2;
+  padding: 3cqw;
+  background: linear-gradient(123deg, color-mix(in srgb, var(--accent) 17%, var(--panel)), var(--panel));
+  gap: 6cqw;
+}
+.recordCase {
+  width: 18cqw;
+  flex: none;
+  position: relative;
+  display: block;
+  box-shadow: 0 10px 22px #0004;
+  border-radius: 5px;
+}
+.recordCase:before {
+  content: '';
+  position: absolute;
+  inset: 2% -24% 2% 28%;
+  border-radius: 50%;
+  background:
+    conic-gradient(
+      from 40deg,
+      transparent,
+      #fff3 13%,
+      transparent 29%,
+      transparent 49%,
+      #fff2 64%,
+      transparent 77%
+    ),
+    repeating-radial-gradient(#090909 0 1px, #262626 1px 2px, #121212 2px 3px);
+  transition: transform 0.35s;
+}
+.resumeTile:hover .recordCase:before {
+  transform: translateX(6%) rotate(30deg);
+}
+.resumeText,
+.quickLink > span {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+.resumeText b {
+  letter-spacing: -0.04em;
+  font-size: clamp(18px, 3.3cqw, 32px);
+  line-height: 1.08;
+  display: -webkit-box;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.resumeText > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--accent);
+  margin-top: 10px;
+}
+.quickAccess small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.quickLink {
+  padding: 12px 2.1cqw;
+  gap: 1.7cqw;
+}
+.quickLink i {
+  display: grid;
+  place-items: center;
+  width: clamp(32px, 5.7cqw, 56px);
+  aspect-ratio: 1;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent);
+  border-radius: 50%;
+  flex: none;
+}
+.quickLink:last-child i {
+  color: var(--ink);
+  background: var(--hover);
+}
+.quickLink > svg {
+  margin-left: auto;
+  color: var(--muted);
+}
+.quickLink:hover,
+.libraryRows button:hover,
+.hitLists button:hover {
+  background: var(--card);
+}
+.vault .feedTabs {
+  margin: 0 0 16px;
+}
+.shelfControls {
+  margin: 15px 0 8px;
+  color: var(--muted);
+}
+.shelfControls label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-right: auto;
+  max-width: 47%;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 10px;
+}
+.shelfControls div {
+  display: flex;
+  gap: 2px;
+  background: var(--panel);
+  padding: 3px;
+  border-radius: 10px;
+}
+.shelfControls div button,
+.browseHead > button:not(.moreText) {
+  padding: 7px;
+  border-radius: 7px;
+}
+.shelfControls button[aria-pressed='true'],
+.browseHead > button:not(.moreText):hover {
+  color: var(--accent);
+  background: var(--hover);
+}
+.shelfControls input,
+.shelfControls select,
+.browseHead select {
+  background: none;
+  font-size: 13px;
+  color: var(--ink);
+  border: 0;
+  padding: 0;
+}
+.shelfControls select {
+  margin-left: -6px;
+}
+.libraryRows button,
+.hitLists button {
+  justify-content: start;
+  text-align: left;
+  padding: 9px;
+  width: 100%;
+  border-bottom: 1px solid var(--line);
+  gap: 14px;
+}
+.libraryRows .musicArt,
+.hitLists .musicArt {
+  width: 46px;
+  border-radius: 7px;
+  flex: none;
+}
+.libraryRows small,
+.libraryRows svg,
+.hitLists svg {
+  color: var(--muted);
+  flex: none;
+}
+.libraryRows small {
+  max-width: 37%;
+  flex: 0 1 auto;
+}
+.libraryRows b,
+.hitLists b,
+.libraryRows small,
+.albumStrip b,
+.albumStrip span:not(.musicArt) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.libraryRows b,
+.hitLists b {
+  margin-right: auto;
+}
+.vault .coverGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 12px;
+  overflow: visible;
+}
+.vault .coverGrid button {
+  position: relative;
+}
+.vault .coverGrid .jacket {
+  border-radius: 9px;
+}
+.vault .coverGrid.artists .jacket {
+  border-radius: 50%;
+}
+.vault .coverGrid small:empty {
+  display: none;
+}
+.vault .coverGrid b {
+  margin-top: 11px;
+}
+.explorePage h1 {
+  margin: 0 0 16px;
+}
+.moodRail {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.moodRail button {
+  gap: 7px;
+  white-space: nowrap;
+  padding: 10px 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  font-size: 13px;
+}
+.moodRail button:hover {
+  background: var(--card);
+}
+.moodRail button[aria-pressed='true'] {
+  color: var(--bg);
+  background: var(--accent);
+  font-weight: 600;
+}
+.browseHead {
+  margin: 27px 0 14px;
+  gap: 6px;
+}
+.browseHead h2 {
+  font-size: clamp(18px, 3.2cqw, 27px);
+  letter-spacing: -0.045em;
+}
+.moreText {
+  font-size: 12px;
+  color: var(--accent);
+  gap: 5px;
+}
+.albumStrip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2cqw;
+}
+.albumStrip button {
+  display: block;
+  text-align: left;
+  overflow: hidden;
+}
+.albumStrip .musicArt,
+.loadingArt {
+  border-radius: 10px;
+}
+.albumStrip img {
+  transition: transform 0.3s;
+}
+.albumStrip button:hover img {
+  transform: scale(1.045);
+}
+.albumStrip b,
+.albumStrip span:not(.musicArt) {
+  display: block;
+}
+.albumStrip b {
+  margin: 11px 0 4px;
+}
+.albumStrip span:not(.musicArt) {
+  font-size: 12px;
+  color: var(--muted);
+}
+.loadingArt {
+  background: var(--panel);
+  aspect-ratio: 1;
+}
+.hitLists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 16px;
+  margin-bottom: 18px;
+}
+@container (min-width:920px) {
+  .vault .coverGrid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+@container (max-width:590px) {
+  .quickAccess {
+    grid-template-columns: 1fr 1fr;
+  }
+  .quickAccess .resumeTile {
+    grid-column: span 2;
+    gap: 10cqw;
+  }
+  .quickLink > svg,
+  .shelfControls > svg {
+    display: none;
+  }
+  .recordCase {
+    width: 24cqw;
+  }
+  .quickLink {
+    gap: 10px;
+  }
+  .shelfControls label {
+    width: 37%;
+  }
+  .vault .coverGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .vaultHead {
+    flex-wrap: wrap;
+  }
+  .vaultHead .primary,
+  .vaultHead .chip {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+  .hitLists {
+    grid-template-columns: 1fr;
+  }
+  .albumStrip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .browseHead h2 {
+    font-size: 17px;
+  }
+  .moodRail button {
+    font-size: 12px;
+    padding: 8px 11px;
+  }
+}
+.rail .sideLists .createList {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 13px 14px 8px calc(var(--gutter) - 9px);
+  width: calc(100% - var(--gutter) - 9px);
+  padding: 7px 9px;
+  gap: 10px;
+  border-radius: 12px;
+  background: linear-gradient(100deg, var(--active), var(--hover));
+  border: 1px solid color-mix(in srgb, var(--accent) 14%, transparent);
+  color: var(--ink);
+  height: 40px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.rail .createList span {
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  background: var(--accent);
+  color: var(--bg);
+  border-radius: 8px;
+}
+.rail .sideLists .createList:hover {
+  background: var(--active);
+  color: var(--accent);
+}
+.listShade {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+}
+.listMenu {
+  position: absolute;
+  width: 238px;
+  padding: 7px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: 0 12px 45px #0008;
+  display: grid;
+}
+.listMenu b {
+  padding: 9px 12px;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.listMenu button {
+  display: flex;
+  justify-content: start;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+.listMenu button:hover {
+  background: var(--hover);
+}
+.listMenu button svg {
+  width: 16px;
+  height: 16px;
+}
+.listMenu button.danger {
+  color: #f57474;
+  border-top: 1px solid var(--line);
+  margin-top: 4px;
+}
+.app .insertList {
+  box-shadow: inset 0 2px var(--accent);
+  background: var(--active);
+}
+button[draggable='true'] img {
+  -webkit-user-drag: none;
+}
+.downloadStatus {
+  padding: 20px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  margin: 24px 0 18px;
+}
+.downloadStatus .jobHead,
+.jobRow,
+.jobTabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.downloadStatus .jobHead > div,
+.jobRow div {
+  flex: 1;
+  min-width: 0;
+}
+.downloadStatus h2,
+.jobRow div small {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.downloadStatus h2 {
+  margin-top: 4px;
+  font-size: 20px;
+}
+.jobTabs {
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 13px;
+}
+.jobTabs button {
+  background: var(--hover);
+  color: var(--muted);
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.jobTabs button[aria-pressed='true'] {
+  background: var(--active);
+  color: var(--accent);
+}
+.jobBar {
+  display: flex;
+  height: 5px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 17px 0;
+  background: var(--line);
+}
+.jobBar i {
+  background: var(--accent);
+  transition: width 0.2s;
+}
+.jobBar i + i {
+  background: #e97778;
+}
+.jobRows {
+  max-height: 218px;
+  overflow-y: auto;
+}
+.jobRow {
+  padding: 7px 8px 7px 0;
+}
+.jobRow .musicArt {
+  width: 38px;
+  border-radius: 7px;
+}
+.jobRow.done svg,
+.jobRow.active svg {
+  color: var(--accent);
+}
+.jobRow.failed > small,
+.jobRow.failed svg {
+  color: #ed797c;
+}
+.jobRow.active svg {
+  animation: jobRotate 1.4s linear infinite;
+}
+@keyframes jobRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}

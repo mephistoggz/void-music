@@ -1,0 +1,81 @@
+{
+  "name": "void-music",
+  "productName": "Void Music",
+  "version": "1.7.0",
+  "description": "Void masa\u00fcst\u00fc m\u00fczik ar\u015fivi ve oynat\u0131c\u0131",
+  "author": "Void Music contributors",
+  "license": "GPL-3.0-only",
+  "main": "dist/main.cjs",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "tools": "node scripts/download-tools.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "pnpm build && electron .",
+    "test": "node --test tests/*.test.mjs",
+    "smoke": "pnpm build && node tests/smoke.mjs",
+    "pack:mac": "pnpm tools && pnpm build && electron-builder --mac dmg --universal",
+    "pack:win": "pnpm tools && pnpm build && electron-builder --win nsis --x64",
+    "test:cloud": "pnpm build && node tests/cloud-smoke.mjs"
+  },
+  "devDependencies": {
+    "@browsermt/bergamot-translator": "0.4.9",
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "franc-min": "6.2.0",
+    "lucide-react": "1.91.0",
+    "music-metadata": "13.4.0",
+    "papaparse": "^5.7.1",
+    "playwright": "1.66.0",
+    "prettier": "^3.10.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "build": {
+    "appId": "app.void.desktop",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "NOTICE",
+      "LICENSE"
+    ],
+    "artifactName": "Void-Music-${version}-${os}-${arch}.${ext}",
+    "mac": {
+      "category": "public.app-category.music",
+      "icon": "assets/icon.icns",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "artifactName": "Void-Music-${version}-macOS-universal.dmg",
+      "extraResources": [
+        {
+          "from": "tools/yt-dlp_macos",
+          "to": "yt-dlp_macos"
+        }
+      ]
+    },
+    "win": {
+      "icon": "assets/icon.ico",
+      "extraResources": [
+        {
+          "from": "tools/yt-dlp.exe",
+          "to": "yt-dlp.exe"
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Void-Music-${version}-Windows-x64-Setup.exe"
+    },
+    "compression": "normal",
+    "toolsets": {
+      "nsis": "1.2.1"
+    },
+    "asarUnpack": [
+      "dist/translate/**/*"
+    ]
+  }
+}

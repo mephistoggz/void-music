@@ -1,87 +1,61 @@
-<p align="right"><a href="README.tr.md">Türkçe</a></p>
+<p align="right"><b>English</b>　·　<a href="README.tr.md">Türkçe</a></p>
 
-<h1><img src="docs/readme/cover.jpg" width="100%" alt="Void Music — macOS"></h1>
+<h1><img src="docs/readme/void-music.svg" width="100%" alt="Void Music for Windows and macOS"></h1>
 
-Play YouTube Music and local audio in one Mac library. Keep Mini Player beside your work, or open the album cover to follow the lyrics.
-
-**[Download Void for Mac](https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg)**
+<p align="center">Your YouTube Music library, synced lyrics and listening recap in one window.</p>
 
 <p align="center">
-  <a href="https://mephistoggz.github.io/void-music/promo.mp4"><img src="docs/promo.gif" width="720" alt="Animated preview of the Mac app"></a><br>
-  <sub><a href="https://mephistoggz.github.io/void-music/promo.mp4">Watch the 30-second video with sound</a> · Mac demo, filmed as Nocturne</sub>
+  <a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe"><img width="238" src="docs/readme/windows.svg" alt="Download for Windows x64"></a>　<a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg"><img width="238" src="docs/readme/macos.svg" alt="Download for Mac, Intel and Apple Silicon"></a>
 </p>
+<p align="center"><a href="#installation">Installation</a>　 ·　 <a href="https://github.com/mephistoggz/void-music/releases/latest">Release notes</a>　 ·　 <a href="https://github.com/mephistoggz/void-mobile">Android</a>　 ·　 <a href="#build-from-source">Build from source</a></p>
 
-## Getting started
+<img src="docs/screenshots/home.png" width="100%" alt="Void Music home with a daily mix, featured song, suggested tracks and most-played artists">
 
-1. On a Mac running macOS 14 or later (Intel or Apple Silicon), open the DMG and drag Void into Applications.
-2. Launch Void. The app is signed ad hoc. If macOS asks for approval, open **System Settings → Privacy & Security**.
-3. Press **⌘F** to find music, **⌘L** to paste a YouTube link or **⌘O** to import audio from your Mac.
+## Start with a song
 
-[What changed in the latest release?](https://github.com/mephistoggz/void-music/releases/latest)
+Search for a song, artist or playlist. Click the lyrics to follow along, jump to a line or translate it on your device. **Adaptive** takes its colors from the current album cover.
 
-## Your library
-
-- **Find your next track.** Search YouTube, browse new releases by mood or genre in Explore, or open Charts for regional rankings. Home suggests songs and playlists based on recent listening.
-- **Bring your own library.** Import local audio with its tags and cover art, paste a public playlist or album link, or import playlist CSV files from Google Takeout. Local tracks stay in their original folders.
-- **Organize playlists.** Drag tracks into lists, reorder songs and crop custom covers. Favourites, albums, artists and listening history live in your Mac library.
-
-## The player
-
-- **Follow a song.** Click the artwork to open Now Playing. Synced lyrics highlight the current line. Click a line to seek to it. Lyrics come from LRCLIB when available.
-- **Keep the music close.** Switch to Mini Player, shuffle or repeat the queue, or use media keys, Control Center, the Dock menu and Touch Bar. Playback continues when you hide the window.
-- **Make it yours.** Choose a light or dark appearance, set a background image and switch between English and Turkish.
-
-### Library, Explore and Charts
-
-![Void library on macOS](docs/screenshots/home.png)
-
-![Close-up of Explore and regional Charts](docs/readme/discover.jpg)
-
-[Open Explore](docs/screenshots/explore.png) and [Charts](docs/screenshots/charts.png) at full size.
-
-## Account and playback
-
-To sync playlists and likes, open **Settings → Google account → Sign in to YouTube Music**. Void refreshes your library at launch and every 30 minutes while open. With this session you can create playlists, edit track order and sync favourites. Removing an account playlist prompts you to confirm whether it will be deleted from your account or removed from your saved library.
-
-YouTube tracks stream through its official embedded player and need an internet connection. Ads, regional availability and embedding permissions depend on YouTube. Local files play through AVFoundation. Your library is stored in SQLite on your Mac, and session cookies stay in WebKit.
-
-## Keyboard shortcuts
-
-| Keys | Action |
+| Your library | Discover |
 | --- | --- |
-| ⌘F | Search |
-| ⌘L | Add song, playlist or album link |
-| ⌘O | Import local audio |
-| ⌘N | Create playlist |
-| Space | Play or pause |
-| ⌘→ / ⌘← | Next or previous track |
-| ⇧⌘M | Open Mini Player |
+| [![Playlists and downloads](docs/screenshots/archive.png)](docs/screenshots/archive.png) | [![Browse releases and moods](docs/screenshots/explore.png)](docs/screenshots/explore.png) |
+| Reorder playlists, crop a cover or bring a playlist over from Spotify. Playlist edits sync to YouTube Music. Custom artwork stays on this device. | Explore new releases and recommendations shaped by the tracks you play. Sign in and select the YouTube channel you use for music. |
 
-## Development
+## Your listening recap
+
+Choose this month, the current year or all time. Guess your busiest hour, flip through your top artists and save a shareable card. Recaps use listening time recorded on this device.
+
+<p align="center"><a href="docs/screenshots/quiz.png"><img width="32%" src="docs/screenshots/quiz.png" alt="Interactive recap question"></a> <a href="docs/screenshots/artist.png"><img width="32%" src="docs/screenshots/artist.png" alt="Top artist card"></a> <a href="docs/screenshots/hours.png"><img width="32%" src="docs/screenshots/hours.png" alt="Hourly listening chart"></a></p>
+
+## Installation
+
+- **Windows x64** — Run the installer and choose the installation folder. This build has no publisher certificate.
+- **macOS** — Open the DMG and drag **Void Music** into Applications. The universal app is ad hoc signed and has no Apple notarization.
+
+**Moving from v1.6?** Version 1.7 is a new Electron and React app. Keep the [older Mac version](https://github.com/mephistoggz/void-music/releases/tag/v1.6) if you still use local audio files. Its local library and sign-in do not migrate. In 1.7, use the top-right sign-in button for your YouTube Music library. Existing Void Desktop profiles on the same computer are reused.
 
 <details>
-<summary>Show build, test and release instructions</summary>
+<summary><b>Playback, downloads and privacy</b></summary>
 
-On macOS 14 or later, install Xcode Command Line Tools with Swift 5.9 or later.
-
-```sh
-git clone https://github.com/mephistoggz/void-music.git
-cd void-music
-swift build
-swift test --no-parallel --disable-xctest -Xswiftc -gnone
-./Scripts/release.sh
-open dist/Void.app
-```
-
-The release script packages a universal app and writes `dist/Void.dmg`. Use the packaged app to test language switching. The [Swift sources](Sources/VoidPlayer) cover the library, playback, account sync and interface.
+- Under Settings → Equalizer, turn on Smart Mix to prepare the next song near the end of the current one. If the next stream is slow to load, playback falls back to a regular track change.
+- Only download music you have permission to save. Availability varies by track and region. Downloads stay on the computer, including after sign-out.
+- Automatic lyric lookup sends the track title and artist to LRCLIB. You can disable it in Settings. Translation uses local Mozilla language packs after the initial download. Automatic translation can miss figurative meanings.
+- The embedded player depends on the YouTube Music web interface. Changes to that service can affect playback or sync. Screenshots use sample listening history.
 
 </details>
 
-## Licence and credits
+## Build from source
 
-[MIT](LICENSE) · Independent project by Mephistoggz. The promo features “Megasong” by SdiviHall (CC0). [OpenGameArt](https://opengameart.org/content/megasong)
+Use Node.js 24 and pnpm 11.25. The tools step downloads the pinned yt-dlp helpers and verifies their SHA-256 hashes.
 
-## More from Void
+```sh
+pnpm install --frozen-lockfile
+pnpm tools
+pnpm test
+pnpm start
+```
 
-- [Void Mobile for Android](https://github.com/mephistoggz/void-mobile#readme)
-- [Void project website](https://mephistoggz.github.io/void-music/)
+Run `pnpm pack:win` for Windows x64 or `pnpm pack:mac` on macOS for a universal DMG. After building, use `node tests/stream-mix.mjs` to exercise two streams with synthetic audio.
+
+[GPL-3.0](LICENSE) · [Credits and third-party notices](NOTICE) · [Design reference by Shakuro](https://dribbble.com/shots/22791298-Music-Streaming-Website) · [Security](SECURITY.md)
+
+Void Music is an independent project. It is not affiliated with YouTube, Google or Spotify.

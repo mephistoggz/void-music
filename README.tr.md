@@ -1,87 +1,61 @@
-<p align="right"><a href="README.md">English</a></p>
+<p align="right"><a href="README.md">English</a>　·　<b>Türkçe</b></p>
 
-<h1><img src="docs/readme/cover.jpg" width="100%" alt="Void Music — macOS"></h1>
+<h1><img src="docs/readme/void-music.svg" width="100%" alt="Windows ve macOS için Void Music"></h1>
 
-YouTube Music ve yerel ses dosyalarını Mac’inde tek arşivden dinle. Çalışırken Mini Player’ı kullan, şarkı sözlerini görmek için albüm kapağına tıkla.
-
-**[Mac için Void’i indir](https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg)**
+<p align="center">YouTube Music arşivin, şarkıyla akan sözler ve dinleme özetin tek pencerede.</p>
 
 <p align="center">
-  <a href="https://mephistoggz.github.io/void-music/promo.mp4"><img src="docs/promo.gif" width="720" alt="Mac uygulamasının hareketli önizlemesi"></a><br>
-  <sub><a href="https://mephistoggz.github.io/void-music/promo.mp4">30 saniyelik videoyu sesli izle</a> · Mac tanıtımı, Nocturne döneminden</sub>
+  <a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe"><img width="238" src="docs/readme/windows.svg" alt="Windows x64 için indir"></a>　<a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg"><img width="238" src="docs/readme/macos.svg" alt="Intel ve Apple Silicon Mac için indir"></a>
 </p>
+<p align="center"><a href="#kurulum">Kurulum</a>　 ·　 <a href="docs/guide.tr.md">Kullanım rehberi</a>　 ·　 <a href="https://github.com/mephistoggz/void-music/releases/latest">Sürüm notları</a>　 ·　 <a href="https://github.com/mephistoggz/void-mobile">Android</a></p>
 
-## İlk kullanım
+<img src="docs/screenshots/home.png" width="100%" alt="Void Music ana sayfasında günün listesi, öne çıkan şarkı, öneriler ve en çok dinlenen sanatçılar">
 
-1. macOS 14 veya üzeri yüklü Intel ya da Apple Silicon Mac’inde DMG’yi aç. Void’i Uygulamalar klasörüne sürükle.
-2. Void’i aç. Uygulama ad hoc imzalıdır. macOS onay isterse **Sistem Ayarları → Gizlilik ve Güvenlik** bölümünü aç.
-3. Müzik aramak için **⌘F**, YouTube bağlantısı eklemek için **⌘L**, Mac’indeki ses dosyalarını içe aktarmak için **⌘O** kullan.
+## Bir şarkıyla başla
 
-[Son sürümde neler değişti?](https://github.com/mephistoggz/void-music/releases/latest)
+Şarkı, sanatçı veya liste ara. Sözleri büyütmek için sağdaki karta, şarkının istediğin bölümüne gitmek için o satıra tıkla. Dilersen sözleri cihazında çevir. **Adaptif** temada renkler çalan şarkının kapağına göre değişir.
 
-## Arşivin
-
-- **Sıradaki şarkını bul.** YouTube’da ara, Keşfet’ten yeni çıkanlara, türlere ve ruh hâline göre listelere göz at. Bölgesel sıralamaları incele veya ana ekranda son dinlediklerine göre öneriler al.
-- **Arşivini taşı.** Yerel ses dosyalarını etiketleri ve kapaklarıyla içe aktar, herkese açık liste veya albüm bağlantısı yapıştır ya da Google Takeout’taki çalma listesi CSV dosyalarını seç. Yerel dosyalar kendi klasörlerinde kalır.
-- **Listelerini düzenle.** Şarkıları sürükleyerek listelere ekle, sırala ve özel kapakları kırp. Favorilerine, albümlere, sanatçılara ve dinleme geçmişine Mac arşivinden eriş.
-
-## Oynatıcı
-
-- **Sözleri takip et.** Oynatıcıdaki kapağa tıklayıp çalan parçayı aç. Eşzamanlı sözlerde o anki satır vurgulanır. Bir satıra tıklayarak şarkının o kısmına geçebilirsin. Sözler, bulunduğunda LRCLIB’den gelir.
-- **Oynatıcıyı elinin altında tut.** Mini Player’a geç, kuyruğu karıştır veya yinele. Medya tuşları, Denetim Merkezi, Dock menüsü ve Touch Bar ile oynatmayı yönet. Pencereyi gizlediğinde müzik devam eder.
-- **Görünümü değiştir.** Açık veya koyu görünümü seç, kendi arka plan resmini kullan ve arayüzü Türkçe ya da İngilizce yap.
-
-### Arşiv, Keşfet ve bölgesel sıralamalar
-
-![macOS üzerinde Void arşivi](docs/screenshots/home.png)
-
-![Keşfet ve bölgesel sıralamaların yakından görünümü](docs/readme/discover.jpg)
-
-Tam boy görmek için [Keşfet](docs/screenshots/explore.png) veya [bölgesel sıralamalar](docs/screenshots/charts.png) ekranını aç.
-
-## Hesap ve oynatma
-
-Listeleri ve beğenileri eşitlemek için **Settings → Google account → Sign in to YouTube Music** yolunu izle. Void arşivi açılışta ve uygulama açıkken 30 dakikada bir yeniler. Bu oturumla liste oluşturabilir, parça sırasını değiştirebilir ve favorilerini eşitleyebilirsin. Hesaptaki bir listeyi kaldırırken onay penceresi, kendi listenin silineceğini veya kaydettiğin listenin arşivinden kaldırılacağını belirtir.
-
-YouTube parçaları resmî gömülü oynatıcıda çalar ve internet bağlantısı gerektirir. Reklamları, bölgesel erişimi ve gömme izinlerini YouTube belirler. Yerel dosyaları AVFoundation oynatır. Arşivin Mac’indeki SQLite veritabanında, oturum çerezlerin WebKit’te saklanır.
-
-## Klavye kısayolları
-
-| Tuşlar | İşlev |
+| Arşivin | Keşfet |
 | --- | --- |
-| ⌘F | Ara |
-| ⌘L | Şarkı, liste veya albüm bağlantısı ekle |
-| ⌘O | Yerel ses dosyası ekle |
-| ⌘N | Liste oluştur |
-| Boşluk | Oynat veya duraklat |
-| ⌘→ / ⌘← | Sonraki veya önceki şarkı |
-| ⇧⌘M | Mini Player’ı aç |
+| [![Arşiv ve indirilenler](docs/screenshots/archive.png)](docs/screenshots/archive.png) | [![Yeni çıkan albümler ve ruh halleri](docs/screenshots/explore.png)](docs/screenshots/explore.png) |
+| Listelerini sürükleyip sırala, kapaklarını kırp veya Spotify’dan bir liste aktar. Liste adı ve içeriği YouTube Music ile eşitlenir. Seçtiğin kapak cihazında kalır. | Dinlediklerine göre önerilen şarkıları ve yeni çıkanları keşfet. Giriş yaptıktan sonra müzik dinlediğin YouTube kanalını seçebilirsin. |
 
-## Geliştirme
+## Dinleme özetin
+
+Bu ay, bu yıl veya tüm zamanlar arasından seçim yap. En çok hangi saatte müzik dinlediğini tahmin et, sanatçı kartlarını çevir ve paylaşım kartını kaydet. Özet, bu cihazda dinlediğin sürelerden hazırlanır.
+
+<p align="center"><a href="docs/screenshots/quiz.png"><img width="32%" src="docs/screenshots/quiz.png" alt="Dinleme sorusu"></a> <a href="docs/screenshots/artist.png"><img width="32%" src="docs/screenshots/artist.png" alt="Sanatçı kartı"></a> <a href="docs/screenshots/hours.png"><img width="32%" src="docs/screenshots/hours.png" alt="Dinleme saatleri"></a></p>
+
+## Kurulum
+
+- **Windows x64** — Kurulum dosyasını açıp yükleme klasörünü seç. Bu sürümde yayıncı sertifikası bulunmuyor.
+- **macOS** — DMG dosyasını açıp **Void Music** uygulamasını Uygulamalar klasörüne sürükle. Intel ve Apple Silicon desteklenir. Uygulama geçici imzalıdır ve Apple noter onayı yoktur.
+
+**v1.6’dan geçiyorsan** yeni uygulamada sağ üstten YouTube Music hesabına giriş yap. Swift sürümünün oturumu ve bilgisayardan eklediğin dosyalar taşınmaz. Bu dosyaları kullanıyorsan [eski Mac sürümünü](https://github.com/mephistoggz/void-music/releases/tag/v1.6) saklayabilirsin. Daha önce aynı bilgisayarda Void Desktop kullandıysan o profil kullanılmaya devam eder.
 
 <details>
-<summary>Derleme, test ve sürüm hazırlama adımlarını göster</summary>
+<summary><b>Ses, indirmeler ve gizlilik</b></summary>
 
-macOS 14 veya üzeri bir Mac’te Swift 5.9 ya da üstünü içeren Xcode Command Line Tools gerekir.
-
-```sh
-git clone https://github.com/mephistoggz/void-music.git
-cd void-music
-swift build
-swift test --no-parallel --disable-xctest -Xswiftc -gnone
-./Scripts/release.sh
-open dist/Void.app
-```
-
-Paketleme betiği Intel ve Apple Silicon için tek uygulama üretir ve `dist/Void.dmg` dosyasını oluşturur. Dil değiştirmeyi paketlenmiş uygulamada deneyebilirsin. Arşiv, oynatma, hesap eşitleme ve arayüz kodları [Swift kaynaklarında](Sources/VoidPlayer) yer alır.
+- Ayarlar → Ekolayzer altında Akıllı geçiş’i aç. Çalan şarkı sona yaklaşırken sıradaki şarkı hazırlanır. Bağlantı yavaşsa normal geçiş yapılır.
+- Yalnızca kaydetme hakkın olan müzikleri indir. Erişim şarkıya ve bölgeye göre değişebilir. İndirilenler oturumu kapattığında cihazda kalır.
+- Otomatik söz araması şarkı ve sanatçı adını LRCLIB’e gönderir. Ayarlardan kapatabilirsin. Çeviri, ilk indirmeden sonra Mozilla dil paketleriyle cihazında çalışır. Mecazlarda ve deyimlerde yanılabilir.
+- YouTube Music’in web arayüzündeki değişiklikler oynatmayı veya eşitlemeyi etkileyebilir. Ekran görüntülerinde örnek bir dinleme geçmişi kullanıldı.
 
 </details>
 
-## Lisans ve katkılar
+## Kaynaktan çalıştırma
 
-[MIT](LICENSE) · Mephistoggz tarafından geliştirilen bağımsız proje. Tanıtım videosunda SdiviHall’un “Megasong” adlı eseri kullanıldı (CC0). [OpenGameArt](https://opengameart.org/content/megasong)
+Node.js 24 ve pnpm 11.25 kullan. Araç kurulumu yt-dlp dosyalarını indirir ve SHA-256 değerlerini doğrular.
 
-## Diğer bağlantılar
+```sh
+pnpm install --frozen-lockfile
+pnpm tools
+pnpm test
+pnpm start
+```
 
-- [Android için Void Mobile](https://github.com/mephistoggz/void-mobile/blob/main/README.tr.md)
-- [Void proje sitesi](https://mephistoggz.github.io/void-music/tr/)
+Windows x64 için `pnpm pack:win`, Mac için macOS üzerinde `pnpm pack:mac` çalıştır. Testler ve kısayollar için [ayrıntılı rehberi](docs/guide.tr.md) incele.
+
+[GPL-3.0](LICENSE) · [Katkılar ve lisanslar](NOTICE) · [Shakuro’nun tasarım referansı](https://dribbble.com/shots/22791298-Music-Streaming-Website) · [Güvenlik](SECURITY.md)
+
+Void Music bağımsız bir projedir. YouTube, Google veya Spotify ile resmî bir bağı yoktur.

@@ -67,7 +67,7 @@ figcaption { font: .8rem/1.4 var(--mono); padding-top:.65rem; }
 summary { cursor:pointer; padding:1rem 0; width:fit-content; }
 .android details .phone-gallery { justify-content:start; }
 .install { background:var(--paper); color:var(--ink); }
-.install-grid { display:grid; grid-template-columns: .85fr 1fr 1fr; gap:clamp(1.4rem,3vw,3.5rem); }
+.install-grid { display:grid; grid-template-columns: .85fr 1fr 1fr 1fr; gap:clamp(1.4rem,3vw,3.5rem); }
 .install article { border-top:1px solid var(--rule); padding-top:.9rem; }
 .install p { margin-top:.65rem; }
 footer .shell { padding-block:1.55rem; flex-wrap:wrap; }
@@ -97,3 +97,6 @@ footer .links { gap:1.2rem; flex-wrap:wrap; }
   nav .language { padding-left:.55rem; }
   .brand { gap:.2rem; font-size:.98rem; }
 }
+
+@media (min-width: 46rem) and (max-width: 62rem) { .install-grid { grid-template-columns: 1fr 1fr; } }
+.mac-preview {background:linear-gradient(135deg,#28433f,#18252e 65%,#201f31)}

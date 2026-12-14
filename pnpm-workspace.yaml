@@ -1,0 +1,8 @@
+allowBuilds:
+  electron: true
+  electron-winstaller: false
+  esbuild: true
+minimumReleaseAgeExclude:
+  - lucide-react@1.91.0
+  - music-metadata@13.4.0
+nodeLinker: hoisted
