@@ -1,6 +1,6 @@
 <p align="right"><b>English</b>　·　<a href="README.tr.md">Türkçe</a></p>
 
-<h1><img src="docs/readme/void-music.svg" width="100%" alt="Void Music for Windows and macOS"></h1>
+<h1><img src="docs/readme/void-music-adaptive.png" width="100%" alt="Void Music for Windows and macOS"></h1>
 
 <p align="center">Your YouTube Music library, synced lyrics and listening recap in one window.</p>
 

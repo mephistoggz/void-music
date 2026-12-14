@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">English</a>　·　<b>Türkçe</b></p>
 
-<h1><img src="docs/readme/void-music.svg" width="100%" alt="Windows ve macOS için Void Music"></h1>
+<h1><img src="docs/readme/void-music-adaptive.png" width="100%" alt="Windows ve macOS için Void Music"></h1>
 
 <p align="center">YouTube Music arşivin, şarkıyla akan sözler ve dinleme özetin tek pencerede.</p>
 
