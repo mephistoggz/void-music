@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="68" viewBox="0 0 258 68" role="img" aria-label="Void Mobile · Android · GitHub">
+  <rect width="258" height="68" rx="16" fill="#bcf6a6"/>
+  <g fill="none" stroke="#102113" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="23" y="16" width="22" height="36" rx="5"/>
+    <path d="M31 21h6M32 47h4M218 41l14-14m-13 0h13v13"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#102113">
+    <text x="66" y="31" font-size="20" font-weight="bold">Void Mobile</text>
+    <text x="66" y="50" font-size="12.5">Android · GitHub</text>
+  </g>
+</svg>

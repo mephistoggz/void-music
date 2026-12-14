@@ -5,9 +5,9 @@
 <p align="center">Your YouTube Music library, synced lyrics and listening recap in one window.</p>
 
 <p align="center">
-  <a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe"><img width="238" src="docs/readme/windows.svg" alt="Download for Windows x64"></a>　<a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg"><img width="238" src="docs/readme/macos.svg" alt="Download for Mac, Intel and Apple Silicon"></a>
+  <a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe"><img width="238" src="docs/readme/windows.svg" alt="Download for Windows x64"></a>　<a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg"><img width="238" src="docs/readme/macos.svg" alt="Download for Mac, Intel and Apple Silicon"></a>　<a href="https://github.com/mephistoggz/void-mobile"><img width="238" src="docs/readme/android.svg" alt="Open the Void Mobile Android repository on GitHub"></a>
 </p>
-<p align="center"><a href="#installation">Installation</a>　 ·　 <a href="https://github.com/mephistoggz/void-music/releases/latest">Release notes</a>　 ·　 <a href="https://github.com/mephistoggz/void-mobile">Android</a>　 ·　 <a href="#build-from-source">Build from source</a></p>
+<p align="center"><a href="#installation">Installation</a>　 ·　 <a href="https://github.com/mephistoggz/void-music/releases/latest">Release notes</a>　 ·　 <a href="#build-from-source">Build from source</a></p>
 
 <img src="docs/screenshots/home.png" width="100%" alt="Void Music home with a daily mix, featured song, suggested tracks and most-played artists">
 
