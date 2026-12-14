@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 260 80" width="260" height="80" role="img" aria-label="macOS · Universal  ·  DMG">
+  <defs>
+    <linearGradient id="accent" x2="90%" y2="75%">
+      <stop stop-color="#919aff"/>
+      <stop offset=".55" stop-color="#cb83ff"/>
+      <stop offset="1" stop-color="#ff74bd"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="100%" y2="35%">
+      <stop stop-color="#919aff" stop-opacity=".8"/>
+      <stop offset=".54" stop-color="#cb83ff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#ff74bd" stop-opacity=".6"/>
+    </linearGradient>
+    <radialGradient id="light" gradientUnits="userSpaceOnUse" cx="29" cy="18" r="100">
+      <stop stop-color="#919aff" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#cb83ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".75" y=".75" width="246.5" height="68.5" rx="16" fill="#0c101b" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="245" height="67" rx="15.25" fill="url(#light)"/>
+  <path fill="url(#accent)" d="M34 26c0-4 3-8 8-8 0 4-3 8-8 8Zm12.5 3.6a8.2 8.2 0 0 0 .9 14.1c-1.6 4.3-4.2 8.4-7.2 8.4-2.4 0-3.5-1.6-6.4-1.6-2.8 0-4.1 1.6-6.4 1.6-3.7 0-8.4-8.6-8.4-15 0-6.3 3.9-10.5 9.2-10.5 2.4 0 4.4 1.6 5.7 1.6 1.2 0 3.9-1.8 6.4-1.8 2.5 0 4.8 1 6.2 3.2Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="32" fill="#fafbff" font-size="19" font-weight="bold" letter-spacing="-.4">macOS</text>
+    <text x="65.5" y="51" fill="#bac3d5" font-size="13">Universal  ·  DMG</text>
+  </g>
+  <path d="M218 24v15m-6-6 6 6 6-6m-15 8v4h18v-4" stroke="#cb83ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

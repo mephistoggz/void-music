@@ -5,9 +5,11 @@
 <p align="center">YouTube Music arşivin, şarkıyla akan sözler ve dinleme özetin tek pencerede.</p>
 
 <p align="center">
-  <a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe"><img width="238" src="docs/readme/windows.svg" alt="Windows x64 için indir"></a>　<a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg"><img width="238" src="docs/readme/macos.svg" alt="Intel ve Apple Silicon Mac için indir"></a>　<a href="https://github.com/mephistoggz/void-mobile"><img width="238" src="docs/readme/android.svg" alt="Android için Void Mobile GitHub deposunu aç"></a>
+  <a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe"><img width="238" src="docs/readme/windows-adaptive.svg" alt="Windows x64 için indir"></a>
+  <a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg"><img width="238" src="docs/readme/macos-adaptive.svg" alt="Intel ve Apple Silicon Mac için indir"></a>
+  <a href="https://github.com/mephistoggz/void-mobile"><img width="238" src="docs/readme/android-adaptive.svg" alt="Android için Void Mobile GitHub deposunu aç"></a>
 </p>
-<p align="center"><a href="#kurulum">Kurulum</a>　 ·　 <a href="docs/guide.tr.md">Kullanım rehberi</a>　 ·　 <a href="https://github.com/mephistoggz/void-music/releases/latest">Sürüm notları</a></p>
+<p align="center"><a href="#kurulum">Kurulum</a> &nbsp;·&nbsp; <a href="docs/guide.tr.md">Kullanım&nbsp;rehberi</a> &nbsp;·&nbsp; <a href="https://github.com/mephistoggz/void-music/releases/latest">Sürüm&nbsp;notları</a></p>
 
 <img src="docs/screenshots/home.png" width="100%" alt="Void Music ana sayfasında günün listesi, öne çıkan şarkı, öneriler ve en çok dinlenen sanatçılar">
 

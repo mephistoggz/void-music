@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 260 80" width="260" height="80" role="img" aria-label="Windows · x64  ·  EXE">
+  <defs>
+    <linearGradient id="accent" x2="90%" y2="75%">
+      <stop stop-color="#62ffd2"/>
+      <stop offset=".55" stop-color="#45caff"/>
+      <stop offset="1" stop-color="#6786ff"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="100%" y2="35%">
+      <stop stop-color="#62ffd2" stop-opacity=".8"/>
+      <stop offset=".54" stop-color="#45caff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#6786ff" stop-opacity=".6"/>
+    </linearGradient>
+    <radialGradient id="light" gradientUnits="userSpaceOnUse" cx="29" cy="18" r="100">
+      <stop stop-color="#62ffd2" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#45caff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".75" y=".75" width="246.5" height="68.5" rx="16" fill="#0c101b" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="245" height="67" rx="15.25" fill="url(#light)"/>
+  <path fill="url(#accent)" d="M21 22h12v12H21zM35 22h12v12H35zM21 36h12v12H21zM35 36h12v12H35z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="32" fill="#fafbff" font-size="19" font-weight="bold" letter-spacing="-.4">Windows</text>
+    <text x="65.5" y="51" fill="#bac3d5" font-size="13">x64  ·  EXE</text>
+  </g>
+  <path d="M218 24v15m-6-6 6 6 6-6m-15 8v4h18v-4" stroke="#45caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
