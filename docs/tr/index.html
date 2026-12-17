@@ -2,7 +2,9 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8">
+  <meta name="google-site-verification" content="MMq3BCCraytHi304OvuayBj6L3-Qx_lQLkWI0MmP1lE">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060709">
   <title>Void Music – Windows, macOS ve Android için müzik oynatıcı</title>
   <meta name="description" content="YouTube Music arşivin, şarkıyla akan sözler ve dinleme özetin tek pencerede.">
   <link rel="canonical" href="https://mephistoggz.github.io/void-music/tr/">
@@ -10,69 +12,158 @@
   <link rel="alternate" hreflang="tr" href="https://mephistoggz.github.io/void-music/tr/">
   <link rel="alternate" hreflang="x-default" href="https://mephistoggz.github.io/void-music/">
   <link rel="icon" type="image/png" href="../favicon.png">
-  <link rel="stylesheet" href="../site.css?v=170">
+  <link rel="preload" as="font" type="font/woff2" href="../fonts/manrope-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../site.css?v=171">
+  <script defer src="../site.js?v=171"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Void Music">
   <meta property="og:title" content="Void Music – Windows, macOS ve Android için müzik oynatıcı">
   <meta property="og:description" content="YouTube Music arşivin, şarkıyla akan sözler ve dinleme özetin tek pencerede.">
   <meta property="og:url" content="https://mephistoggz.github.io/void-music/tr/">
-  <meta property="og:image" content="https://mephistoggz.github.io/void-music/black-hole.jpg">
-  <link rel="preload" as="image" href="../black-hole.jpg">
+  <meta property="og:image" content="https://mephistoggz.github.io/void-music/readme/void-music-adaptive.png">
   <meta property="og:locale" content="tr_TR">
 </head>
-<body>
-<header><div class="shell">
-  <a class="brand" href="https://mephistoggz.github.io/void-music/tr/"><img src="../favicon.png" alt="" width="96" height="96">Void Music</a>
-  <nav aria-label="Gezinme"><a class="guide-link" href="#install">Kurulum</a><a href="https://github.com/mephistoggz/void-music">GitHub</a><a class="language" lang="en" hreflang="en" href="../">English</a></nav>
-</div></header>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="i-windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9.3v9.3H2zm10.7 0H22v9.3h-9.3zM2 12.7h9.3V22H2zm10.7 0H22V22h-9.3z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.15c-3.24.7-3.92-1.38-3.92-1.38-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.26.74-1.55-2.58-.3-5.3-1.3-5.3-5.75 0-1.27.46-2.31 1.2-3.13-.11-.3-.51-1.48.12-3.08 0 0 .98-.31 3.2 1.2 1.88-.52 3.96-.52 5.8 0 2.23-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.79.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.46-2.73 5.45-5.32 5.74.43.36.8 1.07.8 2.16v3.16c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-lyrics" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7m7-2v5m-2.5-2.5h5"/></symbol>
+  <symbol id="i-mix" viewBox="0 0 24 24"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2q2 0 4.5-3.2m5-6Q17 6 19 6h2m-3-3 3 3-3 3"/></symbol>
+  <symbol id="i-colors" viewBox="0 0 24 24"><circle cx="9" cy="9" r="6"/><circle cx="15" cy="15" r="6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+  <symbol id="i-macos" viewBox="16 17 36 36"><path stroke="none" fill="currentColor" d="M34 26c0-4 3-8 8-8 0 4-3 8-8 8Zm12.5 3.6a8.2 8.2 0 0 0 .9 14.1c-1.6 4.3-4.2 8.4-7.2 8.4-2.4 0-3.5-1.6-6.4-1.6-2.8 0-4.1 1.6-6.4 1.6-3.7 0-8.4-8.6-8.4-15 0-6.3 3.9-10.5 9.2-10.5 2.4 0 4.4 1.6 5.7 1.6 1.2 0 3.9-1.8 6.4-1.8 2.5 0 4.8 1 6.2 3.2Z"/></symbol>
+  <symbol id="i-android" viewBox="16 16 36 36"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M17 45a17 17 0 0 1 8.3-14.6l-3.2-5.6a1 1 0 0 1 1.8-1l3.2 5.7a17 17 0 0 1 13.8 0l3.2-5.7a1 1 0 0 1 1.8 1l-3.2 5.6A17 17 0 0 1 51 45Zm9-7a1.65 1.65 0 1 0 3.3 0 1.65 1.65 0 0 0-3.3 0Zm12.7 0a1.65 1.65 0 1 0 3.3 0 1.65 1.65 0 0 0-3.3 0Z"/></symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="eclipse"></span>Void Music</a>
+    <nav id="nav" aria-label="Ana menü">
+      <a href="#mac">Özellikler</a><a href="#android">Android</a><a href="#install">Kurulum</a>
+    </nav>
+    <div class="tools">
+      <a class="git" href="https://github.com/mephistoggz/void-music" aria-label="GitHub"><svg aria-hidden="true" class="icon"><use href="#i-github"/></svg><span>GitHub</span></a>
+      <a class="lang" href="../" hreflang="en" lang="en" aria-label="English"><svg aria-hidden="true" class="icon"><use href="#i-globe"/></svg>EN</a>
+      <button class="toggle" aria-label="Menü" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" class="icon"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
 <main>
-  <section class="hero">
-    <img class="hero-art" src="../black-hole.jpg" alt="" fetchpriority="high">
-    <div class="shell"><div class="hero-copy"><h1>Void <em>Music</em></h1>
-      <p class="lead">YouTube Music arşivin, şarkıyla akan sözler ve dinleme özetin tek pencerede.</p>
-      <div class="actions"><a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe" class="download">Windows</a><a href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg" class="download secondary">macOS</a><a href="https://github.com/mephistoggz/void-mobile" class="download secondary">Android</a></div>
-      <p class="requirements">Windows x64 · macOS (Intel &amp; Apple Silicon) · Android 8.0+</p>
-    </div></div>
+  <section class="intro">
+    <canvas aria-hidden="true"></canvas>
+    <a class="badge" href="https://github.com/mephistoggz/void-music/releases/latest"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>v1.7 <span>·</span> Yenilikler<svg aria-hidden="true" class="icon"><use href="#i-next"/></svg></a>
+    <h1>Void <span>Music</span></h1>
+    <p>YouTube Music arşivin, şarkıyla akan sözler ve dinleme özetin tek pencerede.</p>
+    <div class="actions">
+        <a class="download windows" aria-label="Windows için indir · x64 · EXE" href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe">
+          <svg aria-hidden="true" class="icon"><use href="#i-windows"/></svg><span>Windows<small>x64 · EXE</small></span><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg>
+        </a>
+        <a class="download macos" aria-label="macOS için indir · Universal · DMG" href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg">
+          <svg aria-hidden="true" class="icon"><use href="#i-macos"/></svg><span>macOS<small>Universal · DMG</small></span><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg>
+        </a>
+        <a class="download android" aria-label="Android için indir · 8.0+ · APK" href="https://github.com/mephistoggz/void-mobile/releases/latest/download/Void.apk">
+          <svg aria-hidden="true" class="icon"><use href="#i-android"/></svg><span>Android<small>8.0+ · APK</small></span><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg>
+        </a>
+    </div>
   </section>
-  <section id="mac" class="platform mac"><div class="shell">
-    <div class="platform-layout">
-      <div class="section-copy"><h2>Bilgisayarında <em>Void Music</em></h2><p>Windows ve Mac’te YouTube Music hesabına giriş yap. Listelerini düzenle, sıradaki şarkıyı seç ve dinlerken sözleri cihazında çevir.</p></div>
-      <figure class="mac-preview"><a href="../screenshots/home.png"><img src="../screenshots/home.png" width="1280" height="790" alt="Void uygulamasının arşiv kenar çubuğu, ana ekranı ve alttaki oynatma denetimleri"></a></figure>
+
+  <section class="desktop wrap" id="mac" aria-label="Masaüstü">
+    <div class="stage">
+      <a href="../screenshots/home.png" data-gallery="desktop" aria-label="Büyüt · Günün karması ve dinlediklerine göre önerilen şarkılar"><img src="../screenshots/home.png" width="1280" height="790" alt="Günün karması ve dinlediklerine göre önerilen şarkılar" fetchpriority="high"></a><a href="../screenshots/explore.png" data-gallery="desktop" aria-label="Büyüt · Ruh haline göre listeler ve yeni albümler"><img src="../screenshots/explore.png" width="1280" height="790" alt="Ruh haline göre listeler ve yeni albümler" loading="lazy"></a><a href="../screenshots/archive.png" data-gallery="desktop" aria-label="Büyüt · Çalma listelerin ve indirilen parçalar"><img src="../screenshots/archive.png" width="1280" height="790" alt="Çalma listelerin ve indirilen parçalar" loading="lazy"></a>
+      <span class="expand"><svg aria-hidden="true" class="icon"><use href="#i-expand"/></svg></span>
     </div>
-    <div class="mac-features"><div><h3>Adaptif tema</h3><p>Çalan şarkının kapak renkleri uygulamanın görünümüne yansır.</p></div>
-<div><h3>Şarkıyla akan sözler</h3><p>Çalan parça ekranında sözleri takip et. Zaman eşlemeli sözleri olan parçalarda bir satıra tıklayarak o ana git.</p></div>
-<div><h3>Mini oynatıcı</h3><p>Ctrl veya ⌘ ile birlikte Shift ve M tuşlarına basarak mini oynatıcıyı aç. Çalışırken şarkıyı duraklatabilir veya sıradaki parçaya geçebilirsin.</p></div></div>
-  </div></section>
-  <section id="android" class="platform android"><div class="shell">
-    <div class="platform-layout">
-      <div class="section-copy">
-        <h2><em>Android</em>’de Void</h2>
-        <p>Çalma listelerini çevrimdışı dinlemek için indir, beş bantlı ekolayzerle sesi ayarla ve yolda Android Auto ile oynatmayı kontrol et.</p>
-      </div>
-      <div class="phone-gallery"><figure><a href="../screenshots/android/home.png"><img src="../screenshots/android/home.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Ana ekran"></a><figcaption>Ana ekran</figcaption></figure>
-        <figure><a href="../screenshots/android/player.png"><img src="../screenshots/android/player.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Şimdi çalıyor"></a><figcaption>Şimdi çalıyor</figcaption></figure>
-        <figure><a href="../screenshots/android/library.png"><img src="../screenshots/android/library.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Arşiv"></a><figcaption>Arşiv</figcaption></figure>
+    <div class="switch" role="group" aria-label="Ekran seç">
+      <button aria-pressed="true">Ana sayfa</button><button aria-pressed="false">Keşfet</button><button aria-pressed="false">Arşiv</button>
     </div>
+    <div class="features">
+      <article><svg aria-hidden="true" class="icon"><use href="#i-lyrics"/></svg><h2>Şarkı sözleri</h2><p>Bir satıra tıkla, şarkı oradan devam etsin. Sözleri kendi diline cihazında çevir.</p></article><article><svg aria-hidden="true" class="icon"><use href="#i-mix"/></svg><h2>Akıllı geçiş</h2><p>Void sıradaki şarkıyı önceden hazırlar. Biri biterken diğeri yavaşça duyulmaya başlar.</p></article><article><svg aria-hidden="true" class="icon"><use href="#i-colors"/></svg><h2>Adaptif tema</h2><p>Yeni bir şarkı başladığında albüm kapağının renkleri oynatıcıya yayılır.</p></article>
     </div>
-    <details><summary>Diğer Android ekranları (6)</summary>
-      <div class="phone-gallery">
-        <figure><a href="../screenshots/android/playlist.png"><img src="../screenshots/android/playlist.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Çalma listesi"></a><figcaption>Çalma listesi</figcaption></figure>
-        <figure><a href="../screenshots/android/themes.png"><img src="../screenshots/android/themes.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Temalar"></a><figcaption>Temalar</figcaption></figure>
-        <figure><a href="../screenshots/android/equalizer.png"><img src="../screenshots/android/equalizer.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Ekolayzer"></a><figcaption>Ekolayzer</figcaption></figure>
-        <figure><a href="../screenshots/android/sound.png"><img src="../screenshots/android/sound.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Ses ayarları"></a><figcaption>Ses ayarları</figcaption></figure>
-        <figure><a href="../screenshots/android/sleep.png"><img src="../screenshots/android/sleep.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Uyku zamanlayıcısı"></a><figcaption>Uyku zamanlayıcısı</figcaption></figure>
-        <figure><a href="../screenshots/android/crop.png"><img src="../screenshots/android/crop.png" width="160" height="347" loading="lazy" decoding="async" alt="Android için Void – Liste kapağı düzenleyicisi"></a><figcaption>Liste kapağı düzenleyicisi</figcaption></figure>
-      </div>
-    </details>
-  </div></section>
-  <section id="install" class="platform install"><div class="shell install-grid">
-    <h2>Kurulum</h2>
-    <article><h3>Android</h3><p>Android 8.0 veya üzeri bir telefonda <a href="https://github.com/mephistoggz/void-mobile">Void Mobile sayfasından</a> güncel APK dosyasını indirip aç. Android sorarsa kullandığın tarayıcıya veya dosya yöneticisine yükleme izni ver ve Yükle’ye dokun.</p></article>
-    <article><h3>Windows x64</h3><p>Kurulum dosyasını açıp hedef klasörü seç. Bu sürümde yayıncı sertifikası bulunmuyor.</p></article>
-    <article><h3>macOS</h3><p>İndirdiğin Void.dmg dosyasını aç, Void Music’i Uygulamalar klasörüne sürükle ve oradan başlat.</p>
-    <p>Uygulama ad hoc imzalıdır. macOS ilk açılışta Sistem Ayarları içindeki Gizlilik ve Güvenlik bölümünden onay isteyebilir.</p>
-    <p><a href="https://github.com/mephistoggz/void-music/releases/latest">Son sürüm notları</a></p></article>
-  </div></section>
+  </section>
+
+  <section class="spread wrap">
+    <div class="copy">
+      <strong>DİNLEME ÖZETİ</strong>
+      <h2>Bu ay en çok kimi dinledin?</h2>
+      <p>Tahminini yap, kartları çevir ve favori sanatçılarını gör. Bu ayın, bu yılın veya tüm zamanların özetini paylaş.</p>
+      <a class="link" data-preview="recap" href="../screenshots/quiz.png">Özeti incele <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="fan">
+        <a href="../screenshots/quiz.png" data-gallery="recap" aria-label="Büyüt · Dinleme testi"><img src="../screenshots/quiz.png" width="412" height="732" alt="Dinleme testi" loading="lazy"></a>
+        <a href="../screenshots/artist.png" data-gallery="recap" aria-label="Büyüt · En çok dinlediğin sanatçılar"><img src="../screenshots/artist.png" width="412" height="732" alt="En çok dinlediğin sanatçılar" loading="lazy"></a>
+        <a href="../screenshots/hours.png" data-gallery="recap" aria-label="Büyüt · Dinleme saatlerin"><img src="../screenshots/hours.png" width="412" height="732" alt="Dinleme saatlerin" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="spread wrap" id="android">
+    <div class="copy">
+      <strong>ANDROID</strong>
+      <h2>Void Mobile</h2>
+      <p>Listelerini indir, internetsiz dinle. Beş bantlı ekolayzerle sesi ayarla, yolda Android Auto ile müziğini kontrol et.</p>
+      <a class="download android" aria-label="Android için indir · 8.0+ · APK" href="https://github.com/mephistoggz/void-mobile/releases/latest/download/Void.apk">
+          <svg aria-hidden="true" class="icon"><use href="#i-android"/></svg><span>Android<small>8.0+ · APK</small></span><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg>
+        </a>
+      <a class="link" data-preview="android" href="../screenshots/android/home.png">Tüm ekranları gör <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="fan phones">
+        <a href="../screenshots/android/home.png" data-gallery="android" aria-label="Büyüt · Ana sayfa"><img src="../screenshots/android/home.png" width="160" height="347" alt="Ana sayfa" loading="lazy"></a>
+        <a href="../screenshots/android/player.png" data-gallery="android" aria-label="Büyüt · Şimdi çalıyor"><img src="../screenshots/android/player.png" width="160" height="347" alt="Şimdi çalıyor" loading="lazy"></a>
+        <a href="../screenshots/android/library.png" data-gallery="android" aria-label="Büyüt · Arşiv"><img src="../screenshots/android/library.png" width="160" height="347" alt="Arşiv" loading="lazy"></a>
+        <a href="../screenshots/android/playlist.png" data-gallery="android" aria-label="Büyüt · Çalma listesi"><img src="../screenshots/android/playlist.png" width="160" height="347" alt="Çalma listesi" loading="lazy"></a>
+        <a href="../screenshots/android/themes.png" data-gallery="android" aria-label="Büyüt · Temalar"><img src="../screenshots/android/themes.png" width="160" height="347" alt="Temalar" loading="lazy"></a>
+        <a href="../screenshots/android/equalizer.png" data-gallery="android" aria-label="Büyüt · Ekolayzer"><img src="../screenshots/android/equalizer.png" width="160" height="347" alt="Ekolayzer" loading="lazy"></a>
+        <a href="../screenshots/android/sound.png" data-gallery="android" aria-label="Büyüt · Ses ayarları"><img src="../screenshots/android/sound.png" width="160" height="347" alt="Ses ayarları" loading="lazy"></a>
+        <a href="../screenshots/android/sleep.png" data-gallery="android" aria-label="Büyüt · Uyku zamanlayıcısı"><img src="../screenshots/android/sleep.png" width="160" height="347" alt="Uyku zamanlayıcısı" loading="lazy"></a>
+        <a href="../screenshots/android/crop.png" data-gallery="android" aria-label="Büyüt · Kapak düzenleyici"><img src="../screenshots/android/crop.png" width="160" height="347" alt="Kapak düzenleyici" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="install wrap" id="install">
+    <div class="copy">
+      <h2>Kurulum</h2>
+      <a class="link" href="https://github.com/mephistoggz/void-music/blob/main/docs/guide.tr.md">Kullanım rehberi <svg aria-hidden="true" class="icon"><use href="#i-open"/></svg></a>
+      <a class="link" href="https://github.com/mephistoggz/void-music/releases/latest">Sürüm notları ve SHA-256 <svg aria-hidden="true" class="icon"><use href="#i-open"/></svg></a>
+    </div>
+    <div>
+      <details>
+        <summary><svg aria-hidden="true" class="icon"><use href="#i-windows"/></svg>Windows x64</summary>
+        <div>Void-Music-Setup.exe dosyasını açıp kurulum klasörünü seç. Bu sürümde yayıncı sertifikası bulunmuyor.<a class="download windows" aria-label="Windows için indir · x64 · EXE" href="https://github.com/mephistoggz/void-music/releases/latest/download/Void-Music-Setup.exe">
+          <svg aria-hidden="true" class="icon"><use href="#i-windows"/></svg><span>Windows<small>x64 · EXE</small></span><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg>
+        </a></div>
+      </details><details>
+        <summary><svg aria-hidden="true" class="icon"><use href="#i-macos"/></svg>macOS · Intel &amp; Apple Silicon</summary>
+        <div>Void.dmg dosyasını aç. Void Music’i Uygulamalar klasörüne sürükleyip oradan başlat. Uygulama geçici imzalıdır ve Apple noter onayı yoktur.<a class="download macos" aria-label="macOS için indir · Universal · DMG" href="https://github.com/mephistoggz/void-music/releases/latest/download/Void.dmg">
+          <svg aria-hidden="true" class="icon"><use href="#i-macos"/></svg><span>macOS<small>Universal · DMG</small></span><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg>
+        </a></div>
+      </details><details>
+        <summary><svg aria-hidden="true" class="icon"><use href="#i-android"/></svg>Android 8.0+</summary>
+        <div>Telefonunda Void.apk dosyasını aç. Android isterse tarayıcına veya dosya yöneticine yükleme izni ver ve Yükle’ye dokun.<a class="download android" aria-label="Android için indir · 8.0+ · APK" href="https://github.com/mephistoggz/void-mobile/releases/latest/download/Void.apk">
+          <svg aria-hidden="true" class="icon"><use href="#i-android"/></svg><span>Android<small>8.0+ · APK</small></span><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg>
+        </a></div>
+      </details><details>
+        <summary><svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg>Mac’te v1.6’dan geçiş</summary>
+        <div>Eski Mac sürümünün oturumu ve yerel müzik arşivi taşınmaz. Bu dosyaları kullanıyorsan v1.6’yı sakla. Yeni uygulamada sağ üstten YouTube Music’e giriş yapıp kanalını seç.<p><a class="link" href="https://github.com/mephistoggz/void-music/releases/tag/v1.6">Eski Mac sürümü <svg aria-hidden="true" class="icon"><use href="#i-open"/></svg></a></p></div>
+      </details>
+    </div>
+  </section>
 </main>
-<footer><div class="shell"><span>Bağımsız ve açık kaynaklı bir proje.</span><div class="links"><a href="https://github.com/mephistoggz/void-music/blob/main/LICENSE">Windows + macOS · GPL-3.0</a><a href="https://github.com/mephistoggz/void-mobile/blob/main/LICENSE">Android · GPL-3.0</a></div></div></footer>
-</body></html>
+<footer>
+  <div class="wrap">
+    <div><a class="brand" href="#top"><span class="eclipse"></span>Void Music</a>
+    <p>Bağımsız ve açık kaynaklı bir proje.</p></div>
+    <div><a href="https://github.com/mephistoggz/void-music">GitHub</a><a href="https://github.com/mephistoggz/void-music/blob/main/LICENSE">Masaüstü · GPL-3.0</a><a href="https://github.com/mephistoggz/void-mobile/blob/main/LICENSE">Android · GPL-3.0</a></div>
+  </div>
+</footer>
+<dialog aria-label="Ekran görüntüleri">
+  <button class="close" aria-label="Kapat" autofocus><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button>
+  <img alt="">
+  <div><button aria-label="Önceki"><svg aria-hidden="true" class="icon"><use href="#i-prev"/></svg></button><span aria-live="polite"></span><button aria-label="Sonraki"><svg aria-hidden="true" class="icon"><use href="#i-next"/></svg></button></div>
+</dialog>
+</body>
+</html>
